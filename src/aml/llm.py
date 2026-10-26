@@ -22,6 +22,21 @@ def _to_openai_messages(system, messages) -> list[dict]:
     return out
 
 
+def inline_refs(schema: dict) -> dict:
+    """Resolve local $ref/$defs so models that do not follow references see the full nested shape."""
+    defs = schema.get("$defs", {})
+
+    def walk(node):
+        if isinstance(node, dict):
+            if "$ref" in node:
+                return walk(defs[node["$ref"].rsplit("/", 1)[-1]])
+            return {k: walk(v) for k, v in node.items() if k != "$defs"}
+        if isinstance(node, list):
+            return [walk(v) for v in node]
+        return node
+    return walk(schema)
+
+
 class OpenAIConverse:
     def __init__(self, client=None):
         if client is None:
@@ -38,7 +53,7 @@ class OpenAIConverse:
             kw["temperature"] = ic["temperature"]
         if toolConfig:
             kw["tools"] = [{"type": "function", "function": {"name": t["toolSpec"]["name"], "description": t["toolSpec"].get("description", ""),
-                                                             "parameters": t["toolSpec"]["inputSchema"]["json"]}} for t in toolConfig["tools"]]
+                                                             "parameters": inline_refs(t["toolSpec"]["inputSchema"]["json"])}} for t in toolConfig["tools"]]
             choice = toolConfig.get("toolChoice", {}).get("tool", {}).get("name")
             if choice:
                 kw["tool_choice"] = {"type": "function", "function": {"name": choice}}

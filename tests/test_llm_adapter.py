@@ -27,3 +27,9 @@ def test_converse_maps_request_and_response():
     blocks = r["output"]["message"]["content"]
     assert blocks[0] == {"text": "hi"} and blocks[1]["toolUse"]["input"] == {"a": 1}
     assert r["usage"] == {"inputTokens": 7, "outputTokens": 3}
+
+
+def test_inline_refs_resolves_nested_definitions():
+    from aml.llm import inline_refs
+    out = inline_refs({"type": "object", "properties": {"a": {"$ref": "#/$defs/A"}}, "$defs": {"A": {"type": "object", "properties": {"b": {"type": "string"}}}}})
+    assert "$defs" not in out and out["properties"]["a"]["properties"]["b"] == {"type": "string"}

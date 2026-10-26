@@ -2,7 +2,7 @@
 
 Graph-based anti-money-laundering detection with a read-only, citation-checked investigator, built and evaluated on the IBM synthetic AML dataset.
 
-> **Status:** everything described here is built, tested (276 tests) and measured **except the LLM investigator agent, which has not been run yet** because model access was not available. The system runs end to end today with a deterministic investigator that uses the same tools and checks. The LLM drops into the same slot. Anything that depends on the LLM is marked as a forecast or as pending.
+> **Status:** everything described here is built, tested (281 tests) and measured. The LLM agent has been run on all 200 evaluation alerts using `openai.gpt-oss-120b` through Bedrock's OpenAI-compatible endpoint, because the account has no access to GPT-6 Astra or the Anthropic models (an organisation policy blocks them). The result is that this open-weight model does **not** beat the deterministic investigator. The LLM judge has not been run: it needs 50 human labels first.
 
 ## Purpose
 
@@ -23,7 +23,8 @@ This project asks: **can a graph-based detection system and an LLM investigator 
 | Laundering patterns | Five parameterised Cypher queries. Scatter-gather and gather-scatter are precise on the test period (100% on 4 matches, 83% on 6; gather-scatter falls to 43% over all periods) but miss about half the attempts. Fan-in and fan-out are common in ordinary traffic and are weak evidence on their own (under 1% precision for fan-in) |
 | Investigator (no LLM) | On 200 test alerts the deterministic investigator's cited ids, amounts, dates and parties all match the database (100%, by construction). Recommendation accuracy is 47% strict and 78% when it commits, on 60% of alerts. It is conservative: 26 of 100 true positives are wrongly closed |
 | Safety of the tool layer | Five tools, no free-text input, all Cypher fixed, data horizon set by the server, database text fenced as untrusted. 276 tests, including prompt-injection cases |
-| Not yet done | The LLM agent, its comparison with a one-call baseline, and the LLM judge. Cost forecast below |
+| LLM agent (gpt-oss-120b, 200 alerts) | Cited transaction ids are valid 100% of the time. Stated amounts, dates and counts match the database 91.6% (amounts 90.8%, counts 62.5%), and only 40% of reports have no contradicted or unsupported sentence. Strict recommendation accuracy 43.0% against 47.0% for the deterministic investigator (paired difference -4.0 points, CI -7.0 to -1.0). It names the right typology on 11 of 100 true positives. About 46k input and 8k output tokens and 45 s per alert, 5 of 200 runs failed. See the section below |
+| Not yet done | The LLM judge (needs your 50 labels), a stronger model (Astra or Claude, blocked by account access), and prices for gpt-oss-120b |
 
 What the numbers do not say: the data are synthetic, the classifier leans on payment format (ACH carries 87% of the laundering, a generator artefact), 38% of laundering has no typology label, and three typologies (bipartite, stack, random) have no detector. Full list in [`docs/model_document.md`](docs/model_document.md) section 6.
 
@@ -64,6 +65,21 @@ The judge is the quick evaluator. Human rating is the slow part of evaluating su
 - the judge rates the same 50;
 - Cohen's kappa must be **at least 0.6 on every item**, with at least 30 summaries rated by both;
 - if not, the report says the judge was **not used**, and no judge result is reported.
+
+### What the agent run showed
+
+All figures are from `eval/results/` on the same 200 alerts (100 true positives, 100 false positives), model `openai.gpt-oss-120b`, no prices available for it.
+
+| | deterministic | one-call baseline | tool-using agent |
+|---|---|---|---|
+| Runs completed | 200 | 197 | 195 |
+| Stated amounts, dates, counts that match | 100% | 94.4% | 91.6% |
+| Reports with no contradicted or unsupported sentence | 100% | 5.1% | 40.5% |
+| Strict recommendation accuracy | 47% | 7.5% | 43% |
+| Tokens per alert (in / out) | 0 | 4.7k / 2.7k | 46k / 8k |
+| Median latency | 0.1 s | 10 s | 45 s |
+
+The agent beats the one-call baseline by a wide margin but not the deterministic investigator, which already encodes the typology rules the agent is given in its prompt. The agent leaves most true positives as "needs more information" and closes 23 of 100, and its prose is checkable but often not checked clean: count claims match only 62.5%. The measured tokens are close to the forecast input (50k) and more than double the output (3k). Whether a stronger model changes this is untested.
 
 ### Pricing forecast
 

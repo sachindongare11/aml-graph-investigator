@@ -34,6 +34,9 @@ def evidence_for(alert: Alert, svc) -> dict:
             "transfers_last_24h": {"summary": sub["summary"], "edges": sub["edges"]}, "pattern_checks": ty["checks"]}
 
 
+MAX_REPAIRS = 3
+
+
 class LLMBaseline:
     name = "llm-single-call"
 
@@ -50,20 +53,26 @@ class LLMBaseline:
             ev = evidence_for(alert, self.service_for(as_of))
             tool = {"toolSpec": {"name": "submit_report", "description": "Submit the case report.",
                                  "inputSchema": {"json": CaseReport.model_json_schema()}}}
-            r = self.client.converse(modelId=self.model_id, system=[{"text": PROMPT}],
-                                     messages=[{"role": "user", "content": [{"text": json.dumps(ev, default=str)}]}],
-                                     toolConfig={"tools": [tool], "toolChoice": {"tool": {"name": "submit_report"}}},
-                                     inferenceConfig={"maxTokens": 4096, "temperature": 0})
-            run.input_tokens, run.output_tokens = r["usage"]["inputTokens"], r["usage"]["outputTokens"]
-            call = next((b["toolUse"] for b in r["output"]["message"]["content"] if "toolUse" in b), None)
-            if call is None:
-                run.status, run.failure_detail = "failed_invalid_output", "the model did not call submit_report"
-            else:
+            payload, feedback = json.dumps(ev, default=str), ""
+            for attempt in range(1 + MAX_REPAIRS):                  # same courtesy the agent framework gives: validation errors fed back
+                r = self.client.converse(modelId=self.model_id, system=[{"text": PROMPT}],
+                                         messages=[{"role": "user", "content": [{"text": payload + feedback}]}],
+                                         toolConfig={"tools": [tool], "toolChoice": {"tool": {"name": "submit_report"}}},
+                                         inferenceConfig={"maxTokens": 4096, "temperature": 0})
+                run.input_tokens += r["usage"]["inputTokens"]
+                run.output_tokens += r["usage"]["outputTokens"]
+                call = next((b["toolUse"] for b in r["output"]["message"]["content"] if "toolUse" in b), None)
+                if call is None:
+                    run.status, run.failure_detail = "failed_invalid_output", "the model did not call submit_report"
+                    feedback = "\n\nYour previous attempt did not call submit_report. Call it with the full report."
+                    continue
                 try:
                     rep = CaseReport.model_validate(call["input"])
-                    run.report, run.status = rep.model_copy(update={"alert": alert}), "completed"
+                    run.report, run.status, run.failure_detail = rep.model_copy(update={"alert": alert}), "completed", None
+                    break
                 except ValidationError as e:
                     run.status, run.failure_detail = "failed_invalid_output", str(e)[:400]
+                    feedback = "\n\nYour previous submit_report call failed validation. Fix these errors and call it again:\n" + str(e)[:1500]
         except Exception as e:
             run.failure_detail = f"{type(e).__name__}: {str(e)[:300]}"
         run.seconds = round(time.perf_counter() - t0, 3)
