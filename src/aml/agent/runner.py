@@ -43,6 +43,14 @@ on one of them alone. Use typology "none_identified" when no pattern is supporte
 - Choose "needs_more_information" when the evidence is thin or conflicting and say exactly what is missing. Choose "escalate" only when the transfers themselves \
 corroborate a suspicious structure. Choose "close" only when you checked and found nothing that supports concern.
 
+Decision guide (from past evaluation of the pattern checks; each check lists the size of its match)
+- Strong evidence, recommend "escalate" with confidence high and name the typology: a scatter-gather match with 5 or more intermediate accounts, \
+a gather-scatter match with 8 or more, or a cycle of 4 or more accounts.
+- Weak evidence, recommend "needs_more_information" with confidence medium: fan-in of 11 or more, fan-out of 16 or more, a 3-account cycle, \
+gather-scatter of 5 to 7, scatter-gather of 3 or 4. Name the typology only as "possible" in the reasoning.
+- No match and a classifier score below 0.25: "close". No match and a score of 0.25 or more: "needs_more_information".
+- When a check returns a match, cite the matched transfers (its txn_ids) in the case_summary.
+
 Citations (checked automatically afterwards)
 - In case_summary, every sentence that states a fact about transfers must end with a citation listing the transfers it relies on, like [TXN-0000123] or [TXN-0000123, TXN-0000456]. \
 Use only txn_ids that tools returned.

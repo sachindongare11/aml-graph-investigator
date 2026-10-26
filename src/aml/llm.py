@@ -32,8 +32,8 @@ class OpenAIConverse:
     def converse(self, modelId, messages, system=None, toolConfig=None, inferenceConfig=None, **_):
         kw = {"model": modelId, "messages": _to_openai_messages(system, messages)}
         ic = inferenceConfig or {}
-        if "maxTokens" in ic:
-            kw["max_completion_tokens"] = ic["maxTokens"]
+        if "maxTokens" in ic:                      # reasoning models spend part of the budget thinking; leave room for the answer
+            kw["max_completion_tokens"] = ic["maxTokens"] + int(os.environ.get("AML_LLM_REASONING_HEADROOM", "1500"))
         if "temperature" in ic:
             kw["temperature"] = ic["temperature"]
         if toolConfig:

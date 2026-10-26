@@ -22,7 +22,7 @@ def test_converse_maps_request_and_response():
                     "toolChoice": {"tool": {"name": "submit_report"}}},
         inferenceConfig={"maxTokens": 50, "temperature": 0})
     kw = fake.calls[0]
-    assert kw["messages"][0] == {"role": "system", "content": "sys"} and kw["max_completion_tokens"] == 50
+    assert kw["messages"][0] == {"role": "system", "content": "sys"} and kw["max_completion_tokens"] == 1550
     assert kw["tool_choice"]["function"]["name"] == "submit_report"
     blocks = r["output"]["message"]["content"]
     assert blocks[0] == {"text": "hi"} and blocks[1]["toolUse"]["input"] == {"a": 1}
