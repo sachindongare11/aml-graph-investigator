@@ -122,13 +122,13 @@ def open_strands_agent(alert: Alert, hook: ToolBudgetHook, cfg: AgentConfig):
     from mcp import StdioServerParameters
     from mcp.client.stdio import stdio_client
     from strands import Agent
-    from strands.models import BedrockModel
+    from aml.llm import strands_model
     from strands.tools.mcp import MCPClient
 
     params = StdioServerParameters(command=sys.executable, args=["-I", "-m", "aml.mcp_server.server"], env=tool_server_env(alert, cfg))
     mcp = MCPClient(lambda: stdio_client(params))
     with mcp:
-        agent = Agent(model=BedrockModel(model_id=cfg.model_id, region_name=cfg.region, temperature=cfg.temperature, max_tokens=cfg.max_tokens),
+        agent = Agent(model=strands_model(cfg.model_id, cfg.region, cfg.temperature, cfg.max_tokens),
                       tools=mcp.list_tools_sync(), system_prompt=SYSTEM_PROMPT, hooks=[hook], callback_handler=None,
                       structured_output_model=CaseReport)
         yield agent

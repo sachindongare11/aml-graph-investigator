@@ -67,9 +67,9 @@ def parse_judgement(text: str) -> dict[str, int] | None:
 
 class LLMJudge:
     def __init__(self, model_id: str, region: str = "us-east-1", client=None):
-        import boto3
+        from aml.llm import make_client
         self.model_id = model_id
-        self.client = client or boto3.client("bedrock-runtime", region_name=region)
+        self.client = client or make_client(region)
         self.input_tokens = self.output_tokens = 0
 
     def judge(self, item: dict, retries: int = 1) -> dict[str, int] | None:

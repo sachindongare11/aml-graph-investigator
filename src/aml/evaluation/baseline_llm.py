@@ -38,9 +38,9 @@ class LLMBaseline:
     name = "llm-single-call"
 
     def __init__(self, service_for, model_id: str, region: str = "us-east-1", client=None):
-        import boto3
+        from aml.llm import make_client
         self.service_for, self.model_id = service_for, model_id
-        self.client = client or boto3.client("bedrock-runtime", region_name=region)
+        self.client = client or make_client(region)
 
     def investigate(self, alert: Alert) -> AgentRun:
         t0 = time.perf_counter()
