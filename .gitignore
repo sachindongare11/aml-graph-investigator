@@ -10,3 +10,5 @@ eval/results/*.records.json
 .sandbox-ca.crt
 aml-graph-code.zip
 *.bundle
+eval/results/agent_trace_*.json
+eval/results/*.records.json
