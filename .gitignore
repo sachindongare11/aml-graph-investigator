@@ -1,0 +1,12 @@
+# data, models and generated artefacts are rebuilt by the pipeline (see README)
+data/*
+!data/.gitkeep
+logs/
+.env
+__pycache__/
+*.egg-info/
+.pytest_cache/
+eval/results/*.records.json
+.sandbox-ca.crt
+aml-graph-code.zip
+*.bundle

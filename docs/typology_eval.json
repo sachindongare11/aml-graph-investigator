@@ -1,0 +1,6961 @@
+{
+ "periods": {
+  "train": [
+   "2022-09-01",
+   "2022-09-07"
+  ],
+  "val": [
+   "2022-09-07",
+   "2022-09-09"
+  ],
+  "test": [
+   "2022-09-09",
+   "2022-09-11"
+  ],
+  "tail": [
+   "2022-09-11",
+   "2022-09-20"
+  ]
+ },
+ "window_hours": 96,
+ "chosen_min_degree": {
+  "fan_in": 11,
+  "fan_out": 16,
+  "cycle": 2,
+  "scatter_gather": 6,
+  "gather_scatter": 8
+ },
+ "results": {
+  "fan_in": {
+   "sweep": [
+    {
+     "k": 3,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 21,
+     "attempt_recall": 0.9130434782608695,
+     "attempt_recall_ci": [
+      0.7320359570190598,
+      0.9758205045927666
+     ],
+     "txn_recall": 0.967741935483871,
+     "matches": 64022,
+     "weighted_matches": 64022.0,
+     "matches_per_day": 10670.333333333334,
+     "match_precision_typology": 0.00017181593827121926,
+     "match_precision_typology_ci": [
+      9.594420667950096e-05,
+      0.00030766782487245915
+     ],
+     "match_precision_laundering": 0.000624785230077161,
+     "match_precision_laundering_ci": [
+      0.00045888605898297214,
+      0.0008506101991653939
+     ],
+     "txn_precision_typology": 0.00024420488246961684,
+     "txn_precision_laundering": 0.0025044567391050705
+    },
+    {
+     "k": 3,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 5,
+     "attempt_recall": 0.625,
+     "attempt_recall_ci": [
+      0.3057378545838018,
+      0.863158240538479
+     ],
+     "txn_recall": 0.8870967741935484,
+     "matches": 2060,
+     "weighted_matches": 2060.0,
+     "matches_per_day": 1030.0,
+     "match_precision_typology": 0.0024271844660194173,
+     "match_precision_typology_ci": [
+      0.00103716467230516,
+      0.00566955157956223
+     ],
+     "match_precision_laundering": 0.007766990291262136,
+     "match_precision_laundering_ci": [
+      0.004786489989593438,
+      0.012579959063473426
+     ],
+     "txn_precision_typology": 0.0032200701686932284,
+     "txn_precision_laundering": 0.01749411255827366
+    },
+    {
+     "k": 3,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 7,
+     "attempt_recall": 0.7777777777777778,
+     "attempt_recall_ci": [
+      0.4525833436728054,
+      0.9367762376877727
+     ],
+     "txn_recall": 0.9142857142857143,
+     "matches": 1583,
+     "weighted_matches": 1583.0,
+     "matches_per_day": 791.5,
+     "match_precision_typology": 0.002526847757422615,
+     "match_precision_typology_ci": [
+      0.0009830511148055142,
+      0.0064793194204766456
+     ],
+     "match_precision_laundering": 0.013897662665824383,
+     "match_precision_laundering_ci": [
+      0.009195503243714655,
+      0.020953441679332482
+     ],
+     "txn_precision_typology": 0.0030796564998519394,
+     "txn_precision_laundering": 0.018774059816405092
+    },
+    {
+     "k": 3,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 33,
+     "attempt_recall": 0.825,
+     "attempt_recall_ci": [
+      0.6804970794560756,
+      0.9125469700311694
+     ],
+     "txn_recall": 0.940251572327044,
+     "matches": 67668,
+     "weighted_matches": 67668.0,
+     "matches_per_day": 3759.3333333333335,
+     "match_precision_typology": 0.00029556067860731807,
+     "match_precision_typology_ci": [
+      0.00019134531208904942,
+      0.0004565105606555161
+     ],
+     "match_precision_laundering": 0.0011970207483596382,
+     "match_precision_laundering_ci": [
+      0.0009632814553574444,
+      0.001487392208590841
+     ],
+     "txn_precision_typology": 0.0003858915967265035,
+     "txn_precision_laundering": 0.003309117237480786
+    },
+    {
+     "k": 4,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 20,
+     "attempt_recall": 0.8695652173913043,
+     "attempt_recall_ci": [
+      0.678721020269818,
+      0.9546242348565529
+     ],
+     "txn_recall": 0.9623655913978495,
+     "matches": 20787,
+     "weighted_matches": 20787.0,
+     "matches_per_day": 3464.5,
+     "match_precision_typology": 0.0005291768894020301,
+     "match_precision_typology_ci": [
+      0.0002955158234828166,
+      0.0009474160643730362
+     ],
+     "match_precision_laundering": 0.0015875306682060903,
+     "match_precision_laundering_ci": [
+      0.0011306711672092037,
+      0.0022285771664417053
+     ],
+     "txn_precision_typology": 0.000658494952764943,
+     "txn_precision_laundering": 0.004226875423055417
+    },
+    {
+     "k": 4,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 5,
+     "attempt_recall": 0.625,
+     "attempt_recall_ci": [
+      0.3057378545838018,
+      0.863158240538479
+     ],
+     "txn_recall": 0.8870967741935484,
+     "matches": 1392,
+     "weighted_matches": 1392.0,
+     "matches_per_day": 696.0,
+     "match_precision_typology": 0.0035919540229885057,
+     "match_precision_typology_ci": [
+      0.0015351916042240046,
+      0.008381119816785371
+     ],
+     "match_precision_laundering": 0.011494252873563218,
+     "match_precision_laundering_ci": [
+      0.007087346612628318,
+      0.01859006549487729
+     ],
+     "txn_precision_typology": 0.003779332129963899,
+     "txn_precision_laundering": 0.015907039711191336
+    },
+    {
+     "k": 4,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 7,
+     "attempt_recall": 0.7777777777777778,
+     "attempt_recall_ci": [
+      0.4525833436728054,
+      0.9367762376877727
+     ],
+     "txn_recall": 0.9142857142857143,
+     "matches": 1141,
+     "weighted_matches": 1141.0,
+     "matches_per_day": 570.5,
+     "match_precision_typology": 0.0035056967572304996,
+     "match_precision_typology_ci": [
+      0.0013640938073115544,
+      0.008979345844077773
+     ],
+     "match_precision_laundering": 0.016652059596844872,
+     "match_precision_laundering_ci": [
+      0.010685996510292292,
+      0.02586194164988637
+     ],
+     "txn_precision_typology": 0.0033709321924024374,
+     "txn_precision_laundering": 0.018280824581874758
+    },
+    {
+     "k": 4,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 32,
+     "attempt_recall": 0.8,
+     "attempt_recall_ci": [
+      0.6524239261814334,
+      0.8950013502683313
+     ],
+     "txn_recall": 0.9371069182389937,
+     "matches": 23323,
+     "weighted_matches": 23323.0,
+     "matches_per_day": 1295.7222222222222,
+     "match_precision_typology": 0.0008575226171590275,
+     "match_precision_typology_ci": [
+      0.0005552014436865019,
+      0.001324247165421385
+     ],
+     "match_precision_laundering": 0.003044205290914548,
+     "match_precision_laundering_ci": [
+      0.002414352189000368,
+      0.003837741536367065
+     ],
+     "txn_precision_typology": 0.0009769306674272302,
+     "txn_precision_laundering": 0.005737008953012258
+    },
+    {
+     "k": 5,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 19,
+     "attempt_recall": 0.8260869565217391,
+     "attempt_recall_ci": [
+      0.6286194521470434,
+      0.9302145964938723
+     ],
+     "txn_recall": 0.9516129032258065,
+     "matches": 8642,
+     "weighted_matches": 8642.0,
+     "matches_per_day": 1440.3333333333333,
+     "match_precision_typology": 0.0012728535061328396,
+     "match_precision_typology_ci": [
+      0.0007109014958169028,
+      0.0022780035981649254
+     ],
+     "match_precision_laundering": 0.003818560518398519,
+     "match_precision_laundering_ci": [
+      0.002720383233313984,
+      0.0053576736212090055
+     ],
+     "txn_precision_typology": 0.00137212493313798,
+     "txn_precision_laundering": 0.006938145848353063
+    },
+    {
+     "k": 5,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 5,
+     "attempt_recall": 0.625,
+     "attempt_recall_ci": [
+      0.3057378545838018,
+      0.863158240538479
+     ],
+     "txn_recall": 0.8870967741935484,
+     "matches": 1057,
+     "weighted_matches": 1057.0,
+     "matches_per_day": 528.5,
+     "match_precision_typology": 0.004730368968779565,
+     "match_precision_typology_ci": [
+      0.002022142759312839,
+      0.011025611024098369
+     ],
+     "match_precision_laundering": 0.015137180700094607,
+     "match_precision_laundering_ci": [
+      0.009338596123808768,
+      0.02444740925154604
+     ],
+     "txn_precision_typology": 0.004228196390256216,
+     "txn_precision_laundering": 0.015776852202448566
+    },
+    {
+     "k": 5,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 7,
+     "attempt_recall": 0.7777777777777778,
+     "attempt_recall_ci": [
+      0.4525833436728054,
+      0.9367762376877727
+     ],
+     "txn_recall": 0.9142857142857143,
+     "matches": 921,
+     "weighted_matches": 921.0,
+     "matches_per_day": 460.5,
+     "match_precision_typology": 0.004343105320304018,
+     "match_precision_typology_ci": [
+      0.0016901786908741139,
+      0.011113743624039054
+     ],
+     "match_precision_laundering": 0.02062975027144408,
+     "match_precision_laundering_ci": [
+      0.013246052278629036,
+      0.03199585725485215
+     ],
+     "txn_precision_typology": 0.003589672787518984,
+     "txn_precision_laundering": 0.018293524782548667
+    },
+    {
+     "k": 5,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 31,
+     "attempt_recall": 0.775,
+     "attempt_recall_ci": [
+      0.6249660359590695,
+      0.8768404674532148
+     ],
+     "txn_recall": 0.9308176100628931,
+     "matches": 10623,
+     "weighted_matches": 10623.0,
+     "matches_per_day": 590.1666666666666,
+     "match_precision_typology": 0.0018827073331450625,
+     "match_precision_typology_ci": [
+      0.0012191287326950967,
+      0.0029064244326028597
+     ],
+     "match_precision_laundering": 0.006683611032664972,
+     "match_precision_laundering_ci": [
+      0.0053025288919212425,
+      0.008421360621967817
+     ],
+     "txn_precision_typology": 0.001857196636968252,
+     "txn_precision_laundering": 0.00907893085707115
+    },
+    {
+     "k": 6,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 16,
+     "attempt_recall": 0.6956521739130435,
+     "attempt_recall_ci": [
+      0.4913387093942739,
+      0.8439617197902755
+     ],
+     "txn_recall": 0.9032258064516129,
+     "matches": 4868,
+     "weighted_matches": 4868.0,
+     "matches_per_day": 811.3333333333334,
+     "match_precision_typology": 0.002054231717337716,
+     "match_precision_typology_ci": [
+      0.0011162125400762466,
+      0.0037775426263478833
+     ],
+     "match_precision_laundering": 0.00657354149548069,
+     "match_precision_laundering_ci": [
+      0.004660286846799492,
+      0.009264960640721447
+     ],
+     "txn_precision_typology": 0.00205670633171735,
+     "txn_precision_laundering": 0.009438812986631408
+    },
+    {
+     "k": 6,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 5,
+     "attempt_recall": 0.625,
+     "attempt_recall_ci": [
+      0.3057378545838018,
+      0.863158240538479
+     ],
+     "txn_recall": 0.8870967741935484,
+     "matches": 839,
+     "weighted_matches": 839.0,
+     "matches_per_day": 419.5,
+     "match_precision_typology": 0.0059594755661501785,
+     "match_precision_typology_ci": [
+      0.0025481010770973655,
+      0.013874439053812165
+     ],
+     "match_precision_laundering": 0.017878426698450536,
+     "match_precision_laundering_ci": [
+      0.01086392908526399,
+      0.029287862188446284
+     ],
+     "txn_precision_typology": 0.004603545417067473,
+     "txn_precision_laundering": 0.015665796344647518
+    },
+    {
+     "k": 6,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 7,
+     "attempt_recall": 0.7777777777777778,
+     "attempt_recall_ci": [
+      0.4525833436728054,
+      0.9367762376877727
+     ],
+     "txn_recall": 0.9142857142857143,
+     "matches": 757,
+     "weighted_matches": 757.0,
+     "matches_per_day": 378.5,
+     "match_precision_typology": 0.005284015852047556,
+     "match_precision_typology_ci": [
+      0.0020566788779261833,
+      0.013507138873363966
+     ],
+     "match_precision_laundering": 0.023778071334214,
+     "match_precision_laundering_ci": [
+      0.015092686152423929,
+      0.03727248420629462
+     ],
+     "txn_precision_typology": 0.0038095238095238095,
+     "txn_precision_laundering": 0.01838827838827839
+    },
+    {
+     "k": 6,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 28,
+     "attempt_recall": 0.7,
+     "attempt_recall_ci": [
+      0.545696893456796,
+      0.819253290843047
+     ],
+     "txn_recall": 0.9025157232704403,
+     "matches": 6467,
+     "weighted_matches": 6467.0,
+     "matches_per_day": 359.27777777777777,
+     "match_precision_typology": 0.0029379928869645894,
+     "match_precision_typology_ci": [
+      0.0018817256733858756,
+      0.004584450225588378
+     ],
+     "match_precision_laundering": 0.010514921911241688,
+     "match_precision_laundering_ci": [
+      0.008303261513304086,
+      0.01330777591341951
+     ],
+     "txn_precision_typology": 0.0026105385713895888,
+     "txn_precision_laundering": 0.011706491781806274
+    },
+    {
+     "k": 7,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 13,
+     "attempt_recall": 0.5652173913043478,
+     "attempt_recall_ci": [
+      0.36811049305016963,
+      0.7436563166780135
+     ],
+     "txn_recall": 0.8494623655913979,
+     "matches": 3281,
+     "weighted_matches": 3281.0,
+     "matches_per_day": 546.8333333333334,
+     "match_precision_typology": 0.0027430661383724473,
+     "match_precision_typology_ci": [
+      0.0014438111236533017,
+      0.005205398384652974
+     ],
+     "match_precision_laundering": 0.009143553794574825,
+     "match_precision_laundering_ci": [
+      0.006412295234522366,
+      0.013022918932273376
+     ],
+     "txn_precision_typology": 0.0025664766174487924,
+     "txn_precision_laundering": 0.011208030797719409
+    },
+    {
+     "k": 7,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 5,
+     "attempt_recall": 0.625,
+     "attempt_recall_ci": [
+      0.3057378545838018,
+      0.863158240538479
+     ],
+     "txn_recall": 0.8870967741935484,
+     "matches": 689,
+     "weighted_matches": 689.0,
+     "matches_per_day": 344.5,
+     "match_precision_typology": 0.00725689404934688,
+     "match_precision_typology_ci": [
+      0.0031035330750602444,
+      0.016874482101857543
+     ],
+     "match_precision_laundering": 0.020319303338171262,
+     "match_precision_laundering_ci": [
+      0.0121415940954284,
+      0.03381638533305858
+     ],
+     "txn_precision_typology": 0.004976602540295625,
+     "txn_precision_laundering": 0.015226918220307509
+    },
+    {
+     "k": 7,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 6,
+     "attempt_recall": 0.6666666666666666,
+     "attempt_recall_ci": [
+      0.35419734749908977,
+      0.8794184013172571
+     ],
+     "txn_recall": 0.8571428571428571,
+     "matches": 651,
+     "weighted_matches": 651.0,
+     "matches_per_day": 325.5,
+     "match_precision_typology": 0.006144393241167435,
+     "match_precision_typology_ci": [
+      0.002391913809160118,
+      0.015691237902643162
+     ],
+     "match_precision_laundering": 0.02457757296466974,
+     "match_precision_laundering_ci": [
+      0.015183910311651758,
+      0.039549325939679865
+     ],
+     "txn_precision_typology": 0.003693444136657433,
+     "txn_precision_laundering": 0.017697753154816868
+    },
+    {
+     "k": 7,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 24,
+     "attempt_recall": 0.6,
+     "attempt_recall_ci": [
+      0.44595619827393507,
+      0.7365188938759865
+     ],
+     "txn_recall": 0.8584905660377359,
+     "matches": 4624,
+     "weighted_matches": 4624.0,
+     "matches_per_day": 256.8888888888889,
+     "match_precision_typology": 0.0038927335640138406,
+     "match_precision_typology_ci": [
+      0.002463794438811321,
+      0.0061453161236590965
+     ],
+     "match_precision_laundering": 0.013624567474048443,
+     "match_precision_laundering_ci": [
+      0.010663975007735478,
+      0.01739264646349206
+     ],
+     "txn_precision_typology": 0.003099701384079116,
+     "txn_precision_laundering": 0.013193600763003417
+    },
+    {
+     "k": 8,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 13,
+     "attempt_recall": 0.5652173913043478,
+     "attempt_recall_ci": [
+      0.36811049305016963,
+      0.7436563166780135
+     ],
+     "txn_recall": 0.8494623655913979,
+     "matches": 2529,
+     "weighted_matches": 2529.0,
+     "matches_per_day": 421.5,
+     "match_precision_typology": 0.0035587188612099642,
+     "match_precision_typology_ci": [
+      0.001873379516450026,
+      0.006749978533259832
+     ],
+     "match_precision_laundering": 0.011862396204033215,
+     "match_precision_laundering_ci": [
+      0.008321804864471007,
+      0.016883719239365564
+     ],
+     "txn_precision_typology": 0.0030300124652411545,
+     "txn_precision_laundering": 0.01248441844855691
+    },
+    {
+     "k": 8,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 5,
+     "attempt_recall": 0.625,
+     "attempt_recall_ci": [
+      0.3057378545838018,
+      0.863158240538479
+     ],
+     "txn_recall": 0.8870967741935484,
+     "matches": 590,
+     "weighted_matches": 590.0,
+     "matches_per_day": 295.0,
+     "match_precision_typology": 0.00847457627118644,
+     "match_precision_typology_ci": [
+      0.003625055696197504,
+      0.019683516825498515
+     ],
+     "match_precision_laundering": 0.020338983050847456,
+     "match_precision_laundering_ci": [
+      0.011672214509278703,
+      0.03521166833085914
+     ],
+     "txn_precision_typology": 0.005278499960608209,
+     "txn_precision_laundering": 0.014338611833293942
+    },
+    {
+     "k": 8,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5555555555555556,
+     "attempt_recall_ci": [
+      0.26664734574402965,
+      0.8112245705280859
+     ],
+     "txn_recall": 0.7857142857142857,
+     "matches": 587,
+     "weighted_matches": 587.0,
+     "matches_per_day": 293.5,
+     "match_precision_typology": 0.0068143100511073255,
+     "match_precision_typology_ci": [
+      0.002653006918832867,
+      0.01738891294598369
+     ],
+     "match_precision_laundering": 0.02385008517887564,
+     "match_precision_laundering_ci": [
+      0.01425907932485274,
+      0.03963286057917568
+     ],
+     "txn_precision_typology": 0.0034298476509531787,
+     "txn_precision_laundering": 0.01659089096275026
+    },
+    {
+     "k": 8,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 23,
+     "attempt_recall": 0.575,
+     "attempt_recall_ci": [
+      0.4219480043605999,
+      0.7149083147518411
+     ],
+     "txn_recall": 0.8427672955974843,
+     "matches": 3708,
+     "weighted_matches": 3708.0,
+     "matches_per_day": 206.0,
+     "match_precision_typology": 0.0048543689320388345,
+     "match_precision_typology_ci": [
+      0.0030728558590610933,
+      0.0076607918267668764
+     ],
+     "match_precision_laundering": 0.01564185544768069,
+     "match_precision_laundering_ci": [
+      0.012119871721200926,
+      0.020166419805894405
+     ],
+     "txn_precision_typology": 0.0034618166787227446,
+     "txn_precision_laundering": 0.013834349488477834
+    },
+    {
+     "k": 9,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 12,
+     "attempt_recall": 0.5217391304347826,
+     "attempt_recall_ci": [
+      0.32962429864218495,
+      0.7076313046005428
+     ],
+     "txn_recall": 0.8333333333333334,
+     "matches": 2049,
+     "weighted_matches": 2049.0,
+     "matches_per_day": 341.5,
+     "match_precision_typology": 0.004392386530014641,
+     "match_precision_typology_ci": [
+      0.002312554262364243,
+      0.008327136593471883
+     ],
+     "match_precision_laundering": 0.014153245485602733,
+     "match_precision_laundering_ci": [
+      0.009872298603382026,
+      0.020252578055391848
+     ],
+     "txn_precision_typology": 0.0033982285363500834,
+     "txn_precision_laundering": 0.013505217925107428
+    },
+    {
+     "k": 9,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 5,
+     "attempt_recall": 0.625,
+     "attempt_recall_ci": [
+      0.3057378545838018,
+      0.863158240538479
+     ],
+     "txn_recall": 0.8870967741935484,
+     "matches": 527,
+     "weighted_matches": 527.0,
+     "matches_per_day": 263.5,
+     "match_precision_typology": 0.009487666034155597,
+     "match_precision_typology_ci": [
+      0.004059120273379914,
+      0.02201570129297811
+     ],
+     "match_precision_laundering": 0.020872865275142316,
+     "match_precision_laundering_ci": [
+      0.011694167076479816,
+      0.03698626791580414
+     ],
+     "txn_precision_typology": 0.005510774798486593,
+     "txn_precision_laundering": 0.014229314031913144
+    },
+    {
+     "k": 9,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4444444444444444,
+     "attempt_recall_ci": [
+      0.188775429471914,
+      0.7333526542559703
+     ],
+     "txn_recall": 0.6714285714285714,
+     "matches": 527,
+     "weighted_matches": 527.0,
+     "matches_per_day": 263.5,
+     "match_precision_typology": 0.0056925996204933585,
+     "match_precision_typology_ci": [
+      0.0019378119642160768,
+      0.016601805126833305
+     ],
+     "match_precision_laundering": 0.024667931688804556,
+     "match_precision_laundering_ci": [
+      0.014471605996148931,
+      0.04174403347144366
+     ],
+     "txn_precision_typology": 0.0029038413672944495,
+     "txn_precision_laundering": 0.01626151165684892
+    },
+    {
+     "k": 9,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 21,
+     "attempt_recall": 0.525,
+     "attempt_recall_ci": [
+      0.37497106853929735,
+      0.6706477044981831
+     ],
+     "txn_recall": 0.8081761006289309,
+     "matches": 3105,
+     "weighted_matches": 3105.0,
+     "matches_per_day": 172.5,
+     "match_precision_typology": 0.005475040257648953,
+     "match_precision_typology_ci": [
+      0.003421186674406038,
+      0.008751064237316194
+     ],
+     "match_precision_laundering": 0.017713365539452495,
+     "match_precision_laundering_ci": [
+      0.013634300086214768,
+      0.022984355557096228
+     ],
+     "txn_precision_typology": 0.003678575518149548,
+     "txn_precision_laundering": 0.014528226268178174
+    },
+    {
+     "k": 10,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 12,
+     "attempt_recall": 0.5217391304347826,
+     "attempt_recall_ci": [
+      0.32962429864218495,
+      0.7076313046005428
+     ],
+     "txn_recall": 0.8333333333333334,
+     "matches": 1768,
+     "weighted_matches": 1768.0,
+     "matches_per_day": 294.6666666666667,
+     "match_precision_typology": 0.005090497737556561,
+     "match_precision_typology_ci": [
+      0.0026804104688293354,
+      0.009646650821525288
+     ],
+     "match_precision_laundering": 0.016402714932126698,
+     "match_precision_laundering_ci": [
+      0.011444607834907918,
+      0.023457834911667173
+     ],
+     "txn_precision_typology": 0.003693114129139862,
+     "txn_precision_laundering": 0.013962354062425542
+    },
+    {
+     "k": 10,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 4,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2152125268244419,
+      0.7847874731755581
+     ],
+     "txn_recall": 0.7580645161290323,
+     "matches": 465,
+     "weighted_matches": 465.0,
+     "matches_per_day": 232.5,
+     "match_precision_typology": 0.008602150537634409,
+     "match_precision_typology_ci": [
+      0.003350093905373084,
+      0.021907050511845858
+     ],
+     "match_precision_laundering": 0.021505376344086023,
+     "match_precision_laundering_ci": [
+      0.011722298946194337,
+      0.03912984386707137
+     ],
+     "txn_precision_typology": 0.005103364760833838,
+     "txn_precision_laundering": 0.013926130957529625
+    },
+    {
+     "k": 10,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4444444444444444,
+     "attempt_recall_ci": [
+      0.188775429471914,
+      0.7333526542559703
+     ],
+     "txn_recall": 0.6714285714285714,
+     "matches": 492,
+     "weighted_matches": 492.0,
+     "matches_per_day": 246.0,
+     "match_precision_typology": 0.006097560975609756,
+     "match_precision_typology_ci": [
+      0.002075805672225718,
+      0.017772468454027503
+     ],
+     "match_precision_laundering": 0.024390243902439025,
+     "match_precision_laundering_ci": [
+      0.01400612543474002,
+      0.04214406446461493
+     ],
+     "txn_precision_typology": 0.0029820226633722417,
+     "txn_precision_laundering": 0.015932521087160263
+    },
+    {
+     "k": 10,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 20,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.35199278797099753,
+      0.6480072120290025
+     ],
+     "txn_recall": 0.7830188679245284,
+     "matches": 2727,
+     "weighted_matches": 2727.0,
+     "matches_per_day": 151.5,
+     "match_precision_typology": 0.005867253392005867,
+     "match_precision_typology_ci": [
+      0.0036147467274181885,
+      0.009509998406096697
+     ],
+     "match_precision_laundering": 0.019435276861019434,
+     "match_precision_laundering_ci": [
+      0.014889609917117097,
+      0.025333008633881982
+     ],
+     "txn_precision_typology": 0.003812644505351483,
+     "txn_precision_laundering": 0.014760599611079638
+    },
+    {
+     "k": 11,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 12,
+     "attempt_recall": 0.5217391304347826,
+     "attempt_recall_ci": [
+      0.32962429864218495,
+      0.7076313046005428
+     ],
+     "txn_recall": 0.8333333333333334,
+     "matches": 1547,
+     "weighted_matches": 1547.0,
+     "matches_per_day": 257.8333333333333,
+     "match_precision_typology": 0.005817711700064641,
+     "match_precision_typology_ci": [
+      0.0030636914315939493,
+      0.011020016408071945
+     ],
+     "match_precision_laundering": 0.017453135100193924,
+     "match_precision_laundering_ci": [
+      0.012022180893219872,
+      0.0252747293779516
+     ],
+     "txn_precision_typology": 0.003965918685873654,
+     "txn_precision_laundering": 0.014047028119642811
+    },
+    {
+     "k": 11,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 2,
+     "attempt_recall": 0.25,
+     "attempt_recall_ci": [
+      0.07147768885802765,
+      0.5907301208974108
+     ],
+     "txn_recall": 0.46774193548387094,
+     "matches": 431,
+     "weighted_matches": 431.0,
+     "matches_per_day": 215.5,
+     "match_precision_typology": 0.004640371229698376,
+     "match_precision_typology_ci": [
+      0.0012734542542699634,
+      0.016759778996642553
+     ],
+     "match_precision_laundering": 0.016241299303944315,
+     "match_precision_laundering_ci": [
+      0.007888968501901171,
+      0.03314114453236233
+     ],
+     "txn_precision_typology": 0.0036545146626259027,
+     "txn_precision_laundering": 0.011854889027542562
+    },
+    {
+     "k": 11,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4444444444444444,
+     "attempt_recall_ci": [
+      0.188775429471914,
+      0.7333526542559703
+     ],
+     "txn_recall": 0.6714285714285714,
+     "matches": 453,
+     "weighted_matches": 453.0,
+     "matches_per_day": 226.5,
+     "match_precision_typology": 0.006622516556291391,
+     "match_precision_typology_ci": [
+      0.0022547163259223845,
+      0.019287980311161447
+     ],
+     "match_precision_laundering": 0.024282560706401765,
+     "match_precision_laundering_ci": [
+      0.013611918668840551,
+      0.04295385817810158
+     ],
+     "txn_precision_typology": 0.0030883261272390363,
+     "txn_precision_laundering": 0.015265154857495808
+    },
+    {
+     "k": 11,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 18,
+     "attempt_recall": 0.45,
+     "attempt_recall_ci": [
+      0.30705075280944705,
+      0.6017117011155924
+     ],
+     "txn_recall": 0.7264150943396226,
+     "matches": 2433,
+     "weighted_matches": 2433.0,
+     "matches_per_day": 135.16666666666666,
+     "match_precision_typology": 0.005754212905877518,
+     "match_precision_typology_ci": [
+      0.0034307597970401307,
+      0.00963599021248039
+     ],
+     "match_precision_laundering": 0.019317714755445952,
+     "match_precision_laundering_ci": [
+      0.014558278626128742,
+      0.025592710260469387
+     ],
+     "txn_precision_typology": 0.003745379077761204,
+     "txn_precision_laundering": 0.014349179583630585
+    },
+    {
+     "k": 12,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 10,
+     "attempt_recall": 0.43478260869565216,
+     "attempt_recall_ci": [
+      0.25634368332198654,
+      0.6318895069498304
+     ],
+     "txn_recall": 0.7258064516129032,
+     "matches": 1398,
+     "weighted_matches": 1398.0,
+     "matches_per_day": 233.0,
+     "match_precision_typology": 0.005007153075822604,
+     "match_precision_typology_ci": [
+      0.002427527037958692,
+      0.010299731162967861
+     ],
+     "match_precision_laundering": 0.017167381974248927,
+     "match_precision_laundering_ci": [
+      0.011563161183585418,
+      0.02541790714824323
+     ],
+     "txn_precision_typology": 0.00364362635286497,
+     "txn_precision_laundering": 0.013440932768346334
+    },
+    {
+     "k": 12,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 2,
+     "attempt_recall": 0.25,
+     "attempt_recall_ci": [
+      0.07147768885802765,
+      0.5907301208974108
+     ],
+     "txn_recall": 0.46774193548387094,
+     "matches": 404,
+     "weighted_matches": 404.0,
+     "matches_per_day": 202.0,
+     "match_precision_typology": 0.0049504950495049506,
+     "match_precision_typology_ci": [
+      0.0013586273117416386,
+      0.017868445159531527
+     ],
+     "match_precision_laundering": 0.017326732673267328,
+     "match_precision_laundering_ci": [
+      0.008417754598435901,
+      0.03532864106105544
+     ],
+     "txn_precision_typology": 0.003761122832767636,
+     "txn_precision_laundering": 0.011925511420970553
+    },
+    {
+     "k": 12,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4444444444444444,
+     "attempt_recall_ci": [
+      0.188775429471914,
+      0.7333526542559703
+     ],
+     "txn_recall": 0.6714285714285714,
+     "matches": 408,
+     "weighted_matches": 408.0,
+     "matches_per_day": 204.0,
+     "match_precision_typology": 0.007352941176470588,
+     "match_precision_typology_ci": [
+      0.002503705696770126,
+      0.021392860361636793
+     ],
+     "match_precision_laundering": 0.022058823529411766,
+     "match_precision_laundering_ci": [
+      0.011647627380801173,
+      0.04138635461616077
+     ],
+     "txn_precision_typology": 0.0032305704264352962,
+     "txn_precision_laundering": 0.013752999815395975
+    },
+    {
+     "k": 12,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 16,
+     "attempt_recall": 0.4,
+     "attempt_recall_ci": [
+      0.2634811061240136,
+      0.5540438017260649
+     ],
+     "txn_recall": 0.6635220125786163,
+     "matches": 2212,
+     "weighted_matches": 2212.0,
+     "matches_per_day": 122.88888888888889,
+     "match_precision_typology": 0.0054249547920434,
+     "match_precision_typology_ci": [
+      0.0031060138354507775,
+      0.009458783215024311
+     ],
+     "match_precision_laundering": 0.0189873417721519,
+     "match_precision_laundering_ci": [
+      0.014077691292966594,
+      0.025564853553199315
+     ],
+     "txn_precision_typology": 0.0035867883794856105,
+     "txn_precision_laundering": 0.013718190626753021
+    },
+    {
+     "k": 13,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 8,
+     "attempt_recall": 0.34782608695652173,
+     "attempt_recall_ci": [
+      0.18811054636982238,
+      0.5511002309310836
+     ],
+     "txn_recall": 0.6075268817204301,
+     "matches": 1261,
+     "weighted_matches": 1261.0,
+     "matches_per_day": 210.16666666666666,
+     "match_precision_typology": 0.004758128469468675,
+     "match_precision_typology_ci": [
+      0.002182432825494986,
+      0.010342139421338135
+     ],
+     "match_precision_laundering": 0.016653449643140365,
+     "match_precision_laundering_ci": [
+      0.010917803424724482,
+      0.025325153796163888
+     ],
+     "txn_precision_typology": 0.003221116843875602,
+     "txn_precision_laundering": 0.012171830905618426
+    },
+    {
+     "k": 13,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 2,
+     "attempt_recall": 0.25,
+     "attempt_recall_ci": [
+      0.07147768885802765,
+      0.5907301208974108
+     ],
+     "txn_recall": 0.46774193548387094,
+     "matches": 374,
+     "weighted_matches": 374.0,
+     "matches_per_day": 187.0,
+     "match_precision_typology": 0.0053475935828877,
+     "match_precision_typology_ci": [
+      0.001467699375133793,
+      0.01928597094597431
+     ],
+     "match_precision_laundering": 0.016042780748663103,
+     "match_precision_laundering_ci": [
+      0.00737265566484504,
+      0.03455390827094181
+     ],
+     "txn_precision_typology": 0.0038917892738490746,
+     "txn_precision_laundering": 0.011295681063122924
+    },
+    {
+     "k": 13,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 3,
+     "attempt_recall": 0.3333333333333333,
+     "attempt_recall_ci": [
+      0.12058159868274292,
+      0.6458026525009103
+     ],
+     "txn_recall": 0.5,
+     "matches": 376,
+     "weighted_matches": 376.0,
+     "matches_per_day": 188.0,
+     "match_precision_typology": 0.005319148936170213,
+     "match_precision_typology_ci": [
+      0.0014598859602773114,
+      0.019184508966450037
+     ],
+     "match_precision_laundering": 0.018617021276595744,
+     "match_precision_laundering_ci": [
+      0.009046594161671962,
+      0.037924564342293896
+     ],
+     "txn_precision_typology": 0.0022013782542113325,
+     "txn_precision_laundering": 0.01167687595712098
+    },
+    {
+     "k": 13,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 13,
+     "attempt_recall": 0.325,
+     "attempt_recall_ci": [
+      0.20084316962661727,
+      0.4798254191110202
+     ],
+     "txn_recall": 0.5566037735849056,
+     "matches": 2013,
+     "weighted_matches": 2013.0,
+     "matches_per_day": 111.83333333333333,
+     "match_precision_typology": 0.004967709885742673,
+     "match_precision_typology_ci": [
+      0.002700583353316888,
+      0.009120672217770102
+     ],
+     "match_precision_laundering": 0.01788375558867362,
+     "match_precision_laundering_ci": [
+      0.012945589943499463,
+      0.02465855308885369
+     ],
+     "txn_precision_typology": 0.003154799037518938,
+     "txn_precision_laundering": 0.01244095891631762
+    },
+    {
+     "k": 14,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 6,
+     "attempt_recall": 0.2608695652173913,
+     "attempt_recall_ci": [
+      0.1254844588924897,
+      0.4647039054375056
+     ],
+     "txn_recall": 0.478494623655914,
+     "matches": 1141,
+     "weighted_matches": 1141.0,
+     "matches_per_day": 190.16666666666666,
+     "match_precision_typology": 0.0043821209465381246,
+     "match_precision_typology_ci": [
+      0.0018731612033958697,
+      0.010217245015246079
+     ],
+     "match_precision_laundering": 0.016652059596844872,
+     "match_precision_laundering_ci": [
+      0.010685996510292292,
+      0.02586194164988637
+     ],
+     "txn_precision_typology": 0.002672672672672673,
+     "txn_precision_laundering": 0.01156156156156156
+    },
+    {
+     "k": 14,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 2,
+     "attempt_recall": 0.25,
+     "attempt_recall_ci": [
+      0.07147768885802765,
+      0.5907301208974108
+     ],
+     "txn_recall": 0.46774193548387094,
+     "matches": 343,
+     "weighted_matches": 343.0,
+     "matches_per_day": 171.5,
+     "match_precision_typology": 0.0058309037900874635,
+     "match_precision_typology_ci": [
+      0.0016004697401066164,
+      0.02100812161687017
+     ],
+     "match_precision_laundering": 0.011661807580174927,
+     "match_precision_laundering_ci": [
+      0.004544064800145504,
+      0.029597168546719458
+     ],
+     "txn_precision_typology": 0.004053386060306476,
+     "txn_precision_laundering": 0.008897676717745922
+    },
+    {
+     "k": 14,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 1,
+     "attempt_recall": 0.1111111111111111,
+     "attempt_recall_ci": [
+      0.019890371327130518,
+      0.4350062147680602
+     ],
+     "txn_recall": 0.17142857142857143,
+     "matches": 345,
+     "weighted_matches": 345.0,
+     "matches_per_day": 172.5,
+     "match_precision_typology": 0.0,
+     "match_precision_typology_ci": [
+      0.0,
+      0.011012448056653792
+     ],
+     "match_precision_laundering": 0.008695652173913044,
+     "match_precision_laundering_ci": [
+      0.002961572945911427,
+      0.025250658622800556
+     ],
+     "txn_precision_typology": 0.0,
+     "txn_precision_laundering": 0.0071720290865624065
+    },
+    {
+     "k": 14,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 9,
+     "attempt_recall": 0.225,
+     "attempt_recall_ci": [
+      0.12315953254678531,
+      0.3750339640409305
+     ],
+     "txn_recall": 0.4088050314465409,
+     "matches": 1831,
+     "weighted_matches": 1831.0,
+     "matches_per_day": 101.72222222222223,
+     "match_precision_typology": 0.0038230475150191155,
+     "match_precision_typology_ci": [
+      0.0018530884331985783,
+      0.007870693717805629
+     ],
+     "match_precision_laundering": 0.015292190060076462,
+     "match_precision_laundering_ci": [
+      0.010601106152393338,
+      0.02201293529946823
+     ],
+     "txn_precision_typology": 0.002430133657351154,
+     "txn_precision_laundering": 0.01078605477147397
+    },
+    {
+     "k": 15,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 5,
+     "attempt_recall": 0.21739130434782608,
+     "attempt_recall_ci": [
+      0.09663835601719065,
+      0.41903880182734915
+     ],
+     "txn_recall": 0.40860215053763443,
+     "matches": 1032,
+     "weighted_matches": 1032.0,
+     "matches_per_day": 172.0,
+     "match_precision_typology": 0.003875968992248062,
+     "match_precision_typology_ci": [
+      0.001508265366646149,
+      0.009923598346879163
+     ],
+     "match_precision_laundering": 0.011627906976744186,
+     "match_precision_laundering_ci": [
+      0.006663931832859469,
+      0.02021430901014201
+     ],
+     "txn_precision_typology": 0.0024005053695514847,
+     "txn_precision_laundering": 0.00855969677826911
+    },
+    {
+     "k": 15,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 2,
+     "attempt_recall": 0.25,
+     "attempt_recall_ci": [
+      0.07147768885802765,
+      0.5907301208974108
+     ],
+     "txn_recall": 0.46774193548387094,
+     "matches": 312,
+     "weighted_matches": 312.0,
+     "matches_per_day": 156.0,
+     "match_precision_typology": 0.00641025641025641,
+     "match_precision_typology_ci": [
+      0.001759650481795547,
+      0.023067984636567587
+     ],
+     "match_precision_laundering": 0.009615384615384616,
+     "match_precision_laundering_ci": [
+      0.003275323233329714,
+      0.027884599968680406
+     ],
+     "txn_precision_typology": 0.004240794373189905,
+     "txn_precision_laundering": 0.0076541166735622675
+    },
+    {
+     "k": 15,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 1,
+     "attempt_recall": 0.1111111111111111,
+     "attempt_recall_ci": [
+      0.019890371327130518,
+      0.4350062147680602
+     ],
+     "txn_recall": 0.17142857142857143,
+     "matches": 313,
+     "weighted_matches": 313.0,
+     "matches_per_day": 156.5,
+     "match_precision_typology": 0.0,
+     "match_precision_typology_ci": [
+      -8.568452627128834e-19,
+      0.012124670497813418
+     ],
+     "match_precision_laundering": 0.006389776357827476,
+     "match_precision_laundering_ci": [
+      0.0017540229665585925,
+      0.022995252381123023
+     ],
+     "txn_precision_typology": 0.0,
+     "txn_precision_laundering": 0.006058706779483966
+    },
+    {
+     "k": 15,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 8,
+     "attempt_recall": 0.2,
+     "attempt_recall_ci": [
+      0.10499864973166873,
+      0.34757607381856676
+     ],
+     "txn_recall": 0.36792452830188677,
+     "matches": 1658,
+     "weighted_matches": 1658.0,
+     "matches_per_day": 92.11111111111111,
+     "match_precision_typology": 0.0036188178528347406,
+     "match_precision_typology_ci": [
+      0.0016595372257041982,
+      0.007873019908501613
+     ],
+     "match_precision_laundering": 0.010856453558504222,
+     "match_precision_laundering_ci": [
+      0.006878128793279747,
+      0.01709623795743825
+     ],
+     "txn_precision_typology": 0.0022975865522455474,
+     "txn_precision_laundering": 0.008228109105904994
+    },
+    {
+     "k": 16,
+     "period": "train",
+     "attempts": 23,
+     "attempts_detected": 5,
+     "attempt_recall": 0.21739130434782608,
+     "attempt_recall_ci": [
+      0.09663835601719065,
+      0.41903880182734915
+     ],
+     "txn_recall": 0.40860215053763443,
+     "matches": 935,
+     "weighted_matches": 935.0,
+     "matches_per_day": 155.83333333333334,
+     "match_precision_typology": 0.0042780748663101605,
+     "match_precision_typology_ci": [
+      0.0016648526308816402,
+      0.010948137675470357
+     ],
+     "match_precision_laundering": 0.0074866310160427805,
+     "match_precision_laundering_ci": [
+      0.0036311275734423067,
+      0.015372717164583787
+     ],
+     "txn_precision_typology": 0.0025246653157492607,
+     "txn_precision_laundering": 0.006378101850313922
+    },
+    {
+     "k": 16,
+     "period": "val",
+     "attempts": 8,
+     "attempts_detected": 1,
+     "attempt_recall": 0.125,
+     "attempt_recall_ci": [
+      0.02241690886329618,
+      0.4708948057698615
+     ],
+     "txn_recall": 0.25806451612903225,
+     "matches": 290,
+     "weighted_matches": 290.0,
+     "matches_per_day": 145.0,
+     "match_precision_typology": 0.0034482758620689655,
+     "match_precision_typology_ci": [
+      0.0006089492549414587,
+      0.01927114941046194
+     ],
+     "match_precision_laundering": 0.0034482758620689655,
+     "match_precision_laundering_ci": [
+      0.0006089492549414587,
+      0.01927114941046194
+     ],
+     "txn_precision_typology": 0.0017189514396218307,
+     "txn_precision_laundering": 0.0035453373442200257
+    },
+    {
+     "k": 16,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.2991527535509594
+     ],
+     "txn_recall": 0.0,
+     "matches": 285,
+     "weighted_matches": 285.0,
+     "matches_per_day": 142.5,
+     "match_precision_typology": 0.0,
+     "match_precision_typology_ci": [
+      0.0,
+      0.013300023265346819
+     ],
+     "match_precision_laundering": 0.0,
+     "match_precision_laundering_ci": [
+      0.0,
+      0.013300023265346819
+     ],
+     "txn_precision_typology": 0.0,
+     "txn_precision_laundering": 0.002841840638321128
+    },
+    {
+     "k": 16,
+     "period": "all",
+     "attempts": 40,
+     "attempts_detected": 6,
+     "attempt_recall": 0.15,
+     "attempt_recall_ci": [
+      0.07061091708507436,
+      0.2907262603902002
+     ],
+     "txn_recall": 0.2893081761006289,
+     "matches": 1511,
+     "weighted_matches": 1511.0,
+     "matches_per_day": 83.94444444444444,
+     "match_precision_typology": 0.0033090668431502318,
+     "match_precision_typology_ci": [
+      0.0014142176401078113,
+      0.007723107344893921
+     ],
+     "match_precision_laundering": 0.005956320317670417,
+     "match_precision_laundering_ci": [
+      0.0031367560285664596,
+      0.011281649169706415
+     ],
+     "txn_precision_typology": 0.001893705487629163,
+     "txn_precision_laundering": 0.005495862665184636
+    }
+   ],
+   "chosen_k": 11,
+   "by_length": {},
+   "runtime": {
+    "scan_seconds": 22.2,
+    "workers": 4,
+    "min_degree_floor": 3,
+    "start_accounts": 253678,
+    "skipped_by_degree_cap": 0,
+    "rows": 67668,
+    "truncated_rows": 0
+   },
+   "anchored_latency": {
+    "p50_ms": 2.72933999997349,
+    "p95_ms": 5.220151800017444,
+    "max_ms": 15.092450999873108
+   }
+  },
+  "fan_out": {
+   "sweep": [
+    {
+     "k": 3,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 25,
+     "attempt_recall": 0.8620689655172413,
+     "attempt_recall_ci": [
+      0.6944064228730067,
+      0.9450264914795217
+     ],
+     "txn_recall": 0.9656862745098039,
+     "matches": 52684,
+     "weighted_matches": 52684.0,
+     "matches_per_day": 8780.666666666666,
+     "match_precision_typology": 0.0003036975172727963,
+     "match_precision_typology_ci": [
+      0.00018695180641942584,
+      0.0004933113987447804
+     ],
+     "match_precision_laundering": 0.0008541492673297396,
+     "match_precision_laundering_ci": [
+      0.0006384530617746378,
+      0.00114263337392403
+     ],
+     "txn_precision_typology": 0.00020327552191248214,
+     "txn_precision_laundering": 0.000973039681032846
+    },
+    {
+     "k": 3,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2365895936154873,
+      0.7634104063845127
+     ],
+     "txn_recall": 0.8666666666666667,
+     "matches": 298,
+     "weighted_matches": 298.0,
+     "matches_per_day": 149.0,
+     "match_precision_typology": 0.006711409395973154,
+     "match_precision_typology_ci": [
+      0.001842405569096632,
+      0.02413678351550933
+     ],
+     "match_precision_laundering": 0.05704697986577181,
+     "match_precision_laundering_ci": [
+      0.03591866462997421,
+      0.08945040311946789
+     ],
+     "txn_precision_typology": 0.020994475138121547,
+     "txn_precision_laundering": 0.08876611418047882
+    },
+    {
+     "k": 3,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 6,
+     "attempt_recall": 0.6666666666666666,
+     "attempt_recall_ci": [
+      0.35419734749908977,
+      0.8794184013172571
+     ],
+     "txn_recall": 0.8717948717948718,
+     "matches": 45,
+     "weighted_matches": 45.0,
+     "matches_per_day": 22.5,
+     "match_precision_typology": 0.1111111111111111,
+     "match_precision_typology_ci": [
+      0.04840400437825557,
+      0.23499375490890945
+     ],
+     "match_precision_laundering": 0.3333333333333333,
+     "match_precision_laundering_ci": [
+      0.21358692207276764,
+      0.479297831907446
+     ],
+     "txn_precision_typology": 0.2012779552715655,
+     "txn_precision_laundering": 0.48242811501597443
+    },
+    {
+     "k": 3,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 36,
+     "attempt_recall": 0.75,
+     "attempt_recall_ci": [
+      0.6121535625207292,
+      0.8507951119028997
+     ],
+     "txn_recall": 0.9269005847953217,
+     "matches": 53036,
+     "weighted_matches": 53036.0,
+     "matches_per_day": 2946.4444444444443,
+     "match_precision_typology": 0.0004336676974130779,
+     "match_precision_typology_ci": [
+      0.00028900392250565766,
+      0.0006506972247164713
+     ],
+     "match_precision_laundering": 0.0016215400859793349,
+     "match_precision_laundering_ci": [
+      0.0013133138627978368,
+      0.0020019599897545437
+     ],
+     "txn_precision_typology": 0.0003260407849251906,
+     "txn_precision_laundering": 0.001489296708428
+    },
+    {
+     "k": 4,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 23,
+     "attempt_recall": 0.7931034482758621,
+     "attempt_recall_ci": [
+      0.6160955339174229,
+      0.9015406348441479
+     ],
+     "txn_recall": 0.946078431372549,
+     "matches": 34865,
+     "weighted_matches": 34865.0,
+     "matches_per_day": 5810.833333333333,
+     "match_precision_typology": 0.0004589129499498064,
+     "match_precision_typology_ci": [
+      0.0002825066100374019,
+      0.0007453910302444019
+     ],
+     "match_precision_laundering": 0.0010899182561307902,
+     "match_precision_laundering_ci": [
+      0.0007942140571884015,
+      0.001495555156136999
+     ],
+     "txn_precision_typology": 0.00026793461284836705,
+     "txn_precision_laundering": 0.0009815014056155208
+    },
+    {
+     "k": 4,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2365895936154873,
+      0.7634104063845127
+     ],
+     "txn_recall": 0.8666666666666667,
+     "matches": 100,
+     "weighted_matches": 100.0,
+     "matches_per_day": 50.0,
+     "match_precision_typology": 0.02,
+     "match_precision_typology_ci": [
+      0.005501852234968184,
+      0.07001316294199364
+     ],
+     "match_precision_laundering": 0.13,
+     "match_precision_laundering_ci": [
+      0.07757093858414264,
+      0.2098052189480988
+     ],
+     "txn_precision_typology": 0.04826418289585097,
+     "txn_precision_laundering": 0.1693480101608806
+    },
+    {
+     "k": 4,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 6,
+     "attempt_recall": 0.6666666666666666,
+     "attempt_recall_ci": [
+      0.35419734749908977,
+      0.8794184013172571
+     ],
+     "txn_recall": 0.8717948717948718,
+     "matches": 16,
+     "weighted_matches": 16.0,
+     "matches_per_day": 8.0,
+     "match_precision_typology": 0.3125,
+     "match_precision_typology_ci": [
+      0.14164435051961052,
+      0.5559606813326594
+     ],
+     "match_precision_laundering": 0.8125,
+     "match_precision_laundering_ci": [
+      0.5699064013154177,
+      0.9340852122641323
+     ],
+     "txn_precision_typology": 0.3351063829787234,
+     "txn_precision_laundering": 0.75
+    },
+    {
+     "k": 4,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 34,
+     "attempt_recall": 0.7083333333333334,
+     "attempt_recall_ci": [
+      0.5682047226383246,
+      0.8175858393813663
+     ],
+     "txn_recall": 0.9152046783625731,
+     "matches": 34990,
+     "weighted_matches": 34990.0,
+     "matches_per_day": 1943.888888888889,
+     "match_precision_typology": 0.0006573306659045442,
+     "match_precision_typology_ci": [
+      0.0004380700075878912,
+      0.000986226317740392
+     ],
+     "match_precision_laundering": 0.0020863103743926836,
+     "match_precision_laundering_ci": [
+      0.0016597811457956869,
+      0.0026221608516785204
+     ],
+     "txn_precision_typology": 0.0004336327200131891,
+     "txn_precision_laundering": 0.0016084587473971647
+    },
+    {
+     "k": 5,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 16,
+     "attempt_recall": 0.5517241379310345,
+     "attempt_recall_ci": [
+      0.37547667068067625,
+      0.7158708885125421
+     ],
+     "txn_recall": 0.8578431372549019,
+     "matches": 23904,
+     "weighted_matches": 23904.0,
+     "matches_per_day": 3984.0,
+     "match_precision_typology": 0.000502008032128514,
+     "match_precision_typology_ci": [
+      0.0002871999607923617,
+      0.0008773384557579636
+     ],
+     "match_precision_laundering": 0.0013386880856760374,
+     "match_precision_laundering_ci": [
+      0.0009484557406322082,
+      0.0018891739013510312
+     ],
+     "txn_precision_typology": 0.00032729244983074304,
+     "txn_precision_laundering": 0.0010978323888608352
+    },
+    {
+     "k": 5,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2365895936154873,
+      0.7634104063845127
+     ],
+     "txn_recall": 0.8666666666666667,
+     "matches": 32,
+     "weighted_matches": 32.0,
+     "matches_per_day": 16.0,
+     "match_precision_typology": 0.0625,
+     "match_precision_typology_ci": [
+      0.01731020319515724,
+      0.20147467248003584
+     ],
+     "match_precision_laundering": 0.40625,
+     "match_precision_laundering_ci": [
+      0.25519402480313796,
+      0.5774027342701177
+     ],
+     "txn_precision_typology": 0.09344262295081968,
+     "txn_precision_laundering": 0.3180327868852459
+    },
+    {
+     "k": 5,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 6,
+     "attempt_recall": 0.6666666666666666,
+     "attempt_recall_ci": [
+      0.35419734749908977,
+      0.8794184013172571
+     ],
+     "txn_recall": 0.8717948717948718,
+     "matches": 14,
+     "weighted_matches": 14.0,
+     "matches_per_day": 7.0,
+     "match_precision_typology": 0.35714285714285715,
+     "match_precision_typology_ci": [
+      0.16344490737202735,
+      0.6123599531785959
+     ],
+     "match_precision_laundering": 0.8571428571428571,
+     "match_precision_laundering_ci": [
+      0.600580922361363,
+      0.9599069262620787
+     ],
+     "txn_precision_typology": 0.3684210526315789,
+     "txn_precision_laundering": 0.7953216374269005
+    },
+    {
+     "k": 5,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 27,
+     "attempt_recall": 0.5625,
+     "attempt_recall_ci": [
+      0.4227477150100165,
+      0.6929894535958907
+     ],
+     "txn_recall": 0.8625730994152047,
+     "matches": 23959,
+     "weighted_matches": 23959.0,
+     "matches_per_day": 1331.0555555555557,
+     "match_precision_typology": 0.0007930214115781126,
+     "match_precision_typology_ci": [
+      0.0005077612017946663,
+      0.0012383422319483502
+     ],
+     "match_precision_laundering": 0.0027547059560081807,
+     "match_precision_laundering_ci": [
+      0.0021660218761648184,
+      0.003502821672006029
+     ],
+     "txn_precision_typology": 0.0005507985645629274,
+     "txn_precision_laundering": 0.001923127191524797
+    },
+    {
+     "k": 6,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 16,
+     "attempt_recall": 0.5517241379310345,
+     "attempt_recall_ci": [
+      0.37547667068067625,
+      0.7158708885125421
+     ],
+     "txn_recall": 0.8578431372549019,
+     "matches": 13994,
+     "weighted_matches": 13994.0,
+     "matches_per_day": 2332.3333333333335,
+     "match_precision_typology": 0.0008575103615835358,
+     "match_precision_typology_ci": [
+      0.0004906108399930415,
+      0.0014983815200862438
+     ],
+     "match_precision_laundering": 0.0022152351007574673,
+     "match_precision_laundering_ci": [
+      0.00156110773400506,
+      0.003142588870191404
+     ],
+     "txn_precision_typology": 0.000453973565767799,
+     "txn_precision_laundering": 0.00139045617858023
+    },
+    {
+     "k": 6,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2365895936154873,
+      0.7634104063845127
+     ],
+     "txn_recall": 0.8666666666666667,
+     "matches": 22,
+     "weighted_matches": 22.0,
+     "matches_per_day": 11.0,
+     "match_precision_typology": 0.09090909090909091,
+     "match_precision_typology_ci": [
+      0.025294896282837778,
+      0.2781538065838578
+     ],
+     "match_precision_laundering": 0.5909090909090909,
+     "match_precision_laundering_ci": [
+      0.3873447738289381,
+      0.7674444033117963
+     ],
+     "txn_precision_typology": 0.15447154471544716,
+     "txn_precision_laundering": 0.5121951219512195
+    },
+    {
+     "k": 6,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 6,
+     "attempt_recall": 0.6666666666666666,
+     "attempt_recall_ci": [
+      0.35419734749908977,
+      0.8794184013172571
+     ],
+     "txn_recall": 0.8717948717948718,
+     "matches": 12,
+     "weighted_matches": 12.0,
+     "matches_per_day": 6.0,
+     "match_precision_typology": 0.4166666666666667,
+     "match_precision_typology_ci": [
+      0.19325746190524656,
+      0.6804926643446271
+     ],
+     "match_precision_laundering": 0.9166666666666666,
+     "match_precision_laundering_ci": [
+      0.6461140782014047,
+      0.9851352905492264
+     ],
+     "txn_precision_typology": 0.4064516129032258,
+     "txn_precision_laundering": 0.8387096774193549
+    },
+    {
+     "k": 6,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 27,
+     "attempt_recall": 0.5625,
+     "attempt_recall_ci": [
+      0.4227477150100165,
+      0.6929894535958907
+     ],
+     "txn_recall": 0.8625730994152047,
+     "matches": 14037,
+     "weighted_matches": 14037.0,
+     "matches_per_day": 779.8333333333334,
+     "match_precision_typology": 0.001353565576690176,
+     "match_precision_typology_ci": [
+      0.0008667385447868021,
+      0.002113253765645644
+     ],
+     "match_precision_laundering": 0.004559378784640592,
+     "match_precision_laundering_ci": [
+      0.0035723719957304503,
+      0.005817492497862297
+     ],
+     "txn_precision_typology": 0.000764003273559789,
+     "txn_precision_laundering": 0.002506966673918223
+    },
+    {
+     "k": 7,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 16,
+     "attempt_recall": 0.5517241379310345,
+     "attempt_recall_ci": [
+      0.37547667068067625,
+      0.7158708885125421
+     ],
+     "txn_recall": 0.8578431372549019,
+     "matches": 8603,
+     "weighted_matches": 8603.0,
+     "matches_per_day": 1433.8333333333333,
+     "match_precision_typology": 0.0013948622573520864,
+     "match_precision_typology_ci": [
+      0.0007981149628453487,
+      0.002436706972299827
+     ],
+     "match_precision_laundering": 0.0034871556433802163,
+     "match_precision_laundering_ci": [
+      0.002443799491365814,
+      0.0049737414565238286
+     ],
+     "txn_precision_typology": 0.000635533975646338,
+     "txn_precision_laundering": 0.0018448643407333698
+    },
+    {
+     "k": 7,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2365895936154873,
+      0.7634104063845127
+     ],
+     "txn_recall": 0.8666666666666667,
+     "matches": 18,
+     "weighted_matches": 18.0,
+     "matches_per_day": 9.0,
+     "match_precision_typology": 0.1111111111111111,
+     "match_precision_typology_ci": [
+      0.031018868453582777,
+      0.3280024486660421
+     ],
+     "match_precision_laundering": 0.6666666666666666,
+     "match_precision_laundering_ci": [
+      0.4374906934425036,
+      0.8372144563633714
+     ],
+     "txn_precision_typology": 0.1972318339100346,
+     "txn_precision_laundering": 0.6193771626297578
+    },
+    {
+     "k": 7,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 6,
+     "attempt_recall": 0.6666666666666666,
+     "attempt_recall_ci": [
+      0.35419734749908977,
+      0.8794184013172571
+     ],
+     "txn_recall": 0.8717948717948718,
+     "matches": 10,
+     "weighted_matches": 10.0,
+     "matches_per_day": 5.0,
+     "match_precision_typology": 0.5,
+     "match_precision_typology_ci": [
+      0.2365895936154873,
+      0.7634104063845127
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.7224598312333834,
+      1.0
+     ],
+     "txn_precision_typology": 0.4701492537313433,
+     "txn_precision_laundering": 0.917910447761194
+    },
+    {
+     "k": 7,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 27,
+     "attempt_recall": 0.5625,
+     "attempt_recall_ci": [
+      0.4227477150100165,
+      0.6929894535958907
+     ],
+     "txn_recall": 0.8625730994152047,
+     "matches": 8639,
+     "weighted_matches": 8639.0,
+     "matches_per_day": 479.94444444444446,
+     "match_precision_typology": 0.0021993286259983794,
+     "match_precision_typology_ci": [
+      0.001408479645792447,
+      0.003432705919843743
+     ],
+     "match_precision_laundering": 0.0069452482926264615,
+     "match_precision_laundering_ci": [
+      0.005399853070168028,
+      0.00892895286328793
+     ],
+     "txn_precision_typology": 0.0010692667367429049,
+     "txn_precision_laundering": 0.0033237884664177753
+    },
+    {
+     "k": 8,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 13,
+     "attempt_recall": 0.4482758620689655,
+     "attempt_recall_ci": [
+      0.2841291114874579,
+      0.6245233293193238
+     ],
+     "txn_recall": 0.7549019607843137,
+     "matches": 5388,
+     "weighted_matches": 5388.0,
+     "matches_per_day": 898.0,
+     "match_precision_typology": 0.0016703786191536749,
+     "match_precision_typology_ci": [
+      0.000879048457752083,
+      0.0031718123835604655
+     ],
+     "match_precision_laundering": 0.0046399406087602076,
+     "match_precision_laundering_ci": [
+      0.003144875714032956,
+      0.006840877576642347
+     ],
+     "txn_precision_typology": 0.0007896706970638608,
+     "txn_precision_laundering": 0.0023126070414013064
+    },
+    {
+     "k": 8,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2365895936154873,
+      0.7634104063845127
+     ],
+     "txn_recall": 0.8666666666666667,
+     "matches": 17,
+     "weighted_matches": 17.0,
+     "matches_per_day": 8.5,
+     "match_precision_typology": 0.11764705882352941,
+     "match_precision_typology_ci": [
+      0.03287908001292091,
+      0.3433684249770991
+     ],
+     "match_precision_laundering": 0.6470588235294118,
+     "match_precision_laundering_ci": [
+      0.41299966721211817,
+      0.8269051385609512
+     ],
+     "txn_precision_typology": 0.20212765957446807,
+     "txn_precision_laundering": 0.6134751773049646
+    },
+    {
+     "k": 8,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 6,
+     "attempt_recall": 0.6666666666666666,
+     "attempt_recall_ci": [
+      0.35419734749908977,
+      0.8794184013172571
+     ],
+     "txn_recall": 0.8717948717948718,
+     "matches": 9,
+     "weighted_matches": 9.0,
+     "matches_per_day": 4.5,
+     "match_precision_typology": 0.5555555555555556,
+     "match_precision_typology_ci": [
+      0.26664734574402965,
+      0.8112245705280859
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.7008472464490406,
+      1.0
+     ],
+     "txn_precision_typology": 0.49606299212598426,
+     "txn_precision_laundering": 0.9133858267716536
+    },
+    {
+     "k": 8,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 24,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.36389098932037767,
+      0.6361090106796222
+     ],
+     "txn_recall": 0.8011695906432749,
+     "matches": 5422,
+     "weighted_matches": 5422.0,
+     "matches_per_day": 301.22222222222223,
+     "match_precision_typology": 0.002950940612320177,
+     "match_precision_typology_ci": [
+      0.0018172616784189112,
+      0.004788460095692593
+     ],
+     "match_precision_laundering": 0.009774990778310587,
+     "match_precision_laundering_ci": [
+      0.007481303069566274,
+      0.012762855919520324
+     ],
+     "txn_precision_typology": 0.0014012836576571968,
+     "txn_precision_laundering": 0.004331705321297978
+    },
+    {
+     "k": 9,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 13,
+     "attempt_recall": 0.4482758620689655,
+     "attempt_recall_ci": [
+      0.2841291114874579,
+      0.6245233293193238
+     ],
+     "txn_recall": 0.7549019607843137,
+     "matches": 3477,
+     "weighted_matches": 3477.0,
+     "matches_per_day": 579.5,
+     "match_precision_typology": 0.0025884383088869713,
+     "match_precision_typology_ci": [
+      0.0013623883909894693,
+      0.004912415955177848
+     ],
+     "match_precision_laundering": 0.006614897900488927,
+     "match_precision_laundering_ci": [
+      0.004411931196426445,
+      0.009906904800017635
+     ],
+     "txn_precision_typology": 0.0011014003518759565,
+     "txn_precision_laundering": 0.0030538827938378795
+    },
+    {
+     "k": 9,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4,
+     "attempt_recall_ci": [
+      0.16817758120350967,
+      0.6873304525498135
+     ],
+     "txn_recall": 0.7666666666666667,
+     "matches": 14,
+     "weighted_matches": 14.0,
+     "matches_per_day": 7.0,
+     "match_precision_typology": 0.14285714285714285,
+     "match_precision_typology_ci": [
+      0.04009307373792117,
+      0.399419077638637
+     ],
+     "match_precision_laundering": 0.7142857142857143,
+     "match_precision_laundering_ci": [
+      0.4535045882751561,
+      0.882788120898909
+     ],
+     "txn_precision_typology": 0.21518987341772153,
+     "txn_precision_laundering": 0.6455696202531646
+    },
+    {
+     "k": 9,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5555555555555556,
+     "attempt_recall_ci": [
+      0.26664734574402965,
+      0.8112245705280859
+     ],
+     "txn_recall": 0.7692307692307693,
+     "matches": 8,
+     "weighted_matches": 8.0,
+     "matches_per_day": 4.0,
+     "match_precision_typology": 0.5,
+     "match_precision_typology_ci": [
+      0.2152125268244419,
+      0.7847874731755581
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6755843804891231,
+      1.0
+     ],
+     "txn_precision_typology": 0.46218487394957986,
+     "txn_precision_laundering": 0.907563025210084
+    },
+    {
+     "k": 9,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 22,
+     "attempt_recall": 0.4583333333333333,
+     "attempt_recall_ci": [
+      0.3257502185455351,
+      0.5970916690505266
+     ],
+     "txn_recall": 0.7602339181286549,
+     "matches": 3507,
+     "weighted_matches": 3507.0,
+     "matches_per_day": 194.83333333333334,
+     "match_precision_typology": 0.00427715996578272,
+     "match_precision_typology_ci": [
+      0.0025937547023197225,
+      0.007045415575257028
+     ],
+     "match_precision_laundering": 0.013972055888223553,
+     "match_precision_laundering_ci": [
+      0.010584996620628548,
+      0.018422748986578568
+     ],
+     "txn_precision_typology": 0.0018533567141411117,
+     "txn_precision_laundering": 0.005666994568239168
+    },
+    {
+     "k": 10,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 12,
+     "attempt_recall": 0.41379310344827586,
+     "attempt_recall_ci": [
+      0.2551293527964552,
+      0.5926247152148476
+     ],
+     "txn_recall": 0.7107843137254902,
+     "matches": 2288,
+     "weighted_matches": 2288.0,
+     "matches_per_day": 381.3333333333333,
+     "match_precision_typology": 0.0034965034965034965,
+     "match_precision_typology_ci": [
+      0.0017727730910541517,
+      0.006884718770512547
+     ],
+     "match_precision_laundering": 0.008741258741258742,
+     "match_precision_laundering_ci": [
+      0.005665716546495739,
+      0.013463703217941735
+     ],
+     "txn_precision_typology": 0.0014325798292760038,
+     "txn_precision_laundering": 0.003922304773948782
+    },
+    {
+     "k": 10,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4,
+     "attempt_recall_ci": [
+      0.16817758120350967,
+      0.6873304525498135
+     ],
+     "txn_recall": 0.7666666666666667,
+     "matches": 12,
+     "weighted_matches": 12.0,
+     "matches_per_day": 6.0,
+     "match_precision_typology": 0.16666666666666666,
+     "match_precision_typology_ci": [
+      0.046964147614822246,
+      0.44803635738467273
+     ],
+     "match_precision_laundering": 0.6666666666666666,
+     "match_precision_laundering_ci": [
+      0.3906175873976139,
+      0.8618821601026386
+     ],
+     "txn_precision_typology": 0.2328767123287671,
+     "txn_precision_laundering": 0.6164383561643836
+    },
+    {
+     "k": 10,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5555555555555556,
+     "attempt_recall_ci": [
+      0.26664734574402965,
+      0.8112245705280859
+     ],
+     "txn_recall": 0.7692307692307693,
+     "matches": 8,
+     "weighted_matches": 8.0,
+     "matches_per_day": 4.0,
+     "match_precision_typology": 0.5,
+     "match_precision_typology_ci": [
+      0.2152125268244419,
+      0.7847874731755581
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6755843804891231,
+      1.0
+     ],
+     "txn_precision_typology": 0.46218487394957986,
+     "txn_precision_laundering": 0.907563025210084
+    },
+    {
+     "k": 10,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 21,
+     "attempt_recall": 0.4375,
+     "attempt_recall_ci": [
+      0.30701054640410924,
+      0.5772522849899834
+     ],
+     "txn_recall": 0.7339181286549707,
+     "matches": 2316,
+     "weighted_matches": 2316.0,
+     "matches_per_day": 128.66666666666666,
+     "match_precision_typology": 0.006044905008635579,
+     "match_precision_typology_ci": [
+      0.0036042340937185746,
+      0.010121530630907453
+     ],
+     "match_precision_laundering": 0.018998272884283247,
+     "match_precision_laundering_ci": [
+      0.014182543177557743,
+      0.025407056388205715
+     ],
+     "txn_precision_typology": 0.0024689657885935746,
+     "txn_precision_laundering": 0.007347878263264543
+    },
+    {
+     "k": 11,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 11,
+     "attempt_recall": 0.3793103448275862,
+     "attempt_recall_ci": [
+      0.2268779573086734,
+      0.5599777379071503
+     ],
+     "txn_recall": 0.6715686274509803,
+     "matches": 1552,
+     "weighted_matches": 1552.0,
+     "matches_per_day": 258.6666666666667,
+     "match_precision_typology": 0.004510309278350515,
+     "match_precision_typology_ci": [
+      0.002186467969930094,
+      0.00928102332224258
+     ],
+     "match_precision_laundering": 0.012242268041237113,
+     "match_precision_laundering_ci": [
+      0.007851227922153,
+      0.01904199822631867
+     ],
+     "txn_precision_typology": 0.0018256199778793492,
+     "txn_precision_laundering": 0.005037112055754701
+    },
+    {
+     "k": 11,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 3,
+     "attempt_recall": 0.3,
+     "attempt_recall_ci": [
+      0.10778928748621182,
+      0.6032267800204347
+     ],
+     "txn_recall": 0.65,
+     "matches": 10,
+     "weighted_matches": 10.0,
+     "matches_per_day": 5.0,
+     "match_precision_typology": 0.2,
+     "match_precision_typology_ci": [
+      0.05668094798069332,
+      0.5098431532792765
+     ],
+     "match_precision_laundering": 0.8,
+     "match_precision_laundering_ci": [
+      0.49015684672072346,
+      0.9433190520193067
+     ],
+     "txn_precision_typology": 0.26506024096385544,
+     "txn_precision_laundering": 0.7650602409638554
+    },
+    {
+     "k": 11,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5555555555555556,
+     "attempt_recall_ci": [
+      0.26664734574402965,
+      0.8112245705280859
+     ],
+     "txn_recall": 0.7692307692307693,
+     "matches": 8,
+     "weighted_matches": 8.0,
+     "matches_per_day": 4.0,
+     "match_precision_typology": 0.5,
+     "match_precision_typology_ci": [
+      0.2152125268244419,
+      0.7847874731755581
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6755843804891231,
+      1.0
+     ],
+     "txn_precision_typology": 0.46218487394957986,
+     "txn_precision_laundering": 0.907563025210084
+    },
+    {
+     "k": 11,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 19,
+     "attempt_recall": 0.3958333333333333,
+     "attempt_recall_ci": [
+      0.2702062649595058,
+      0.5368984540306487
+     ],
+     "txn_recall": 0.6900584795321637,
+     "matches": 1578,
+     "weighted_matches": 1578.0,
+     "matches_per_day": 87.66666666666667,
+     "match_precision_typology": 0.008238276299112801,
+     "match_precision_typology_ci": [
+      0.004820757750433863,
+      0.014044342269694575
+     ],
+     "match_precision_laundering": 0.027249683143219267,
+     "match_precision_laundering_ci": [
+      0.020292703972610505,
+      0.036502868984884106
+     ],
+     "txn_precision_typology": 0.0031284797709316505,
+     "txn_precision_laundering": 0.009544514555384697
+    },
+    {
+     "k": 12,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 9,
+     "attempt_recall": 0.3103448275862069,
+     "attempt_recall_ci": [
+      0.17275424489768068,
+      0.49230470472718546
+     ],
+     "txn_recall": 0.5735294117647058,
+     "matches": 1064,
+     "weighted_matches": 1064.0,
+     "matches_per_day": 177.33333333333334,
+     "match_precision_typology": 0.005639097744360902,
+     "match_precision_typology_ci": [
+      0.002586900244714463,
+      0.012248258827567417
+     ],
+     "match_precision_laundering": 0.014097744360902255,
+     "match_precision_laundering_ci": [
+      0.008561714045781255,
+      0.023129877665948272
+     ],
+     "txn_precision_typology": 0.0020723736649131195,
+     "txn_precision_laundering": 0.0056326053456613
+    },
+    {
+     "k": 12,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 3,
+     "attempt_recall": 0.3,
+     "attempt_recall_ci": [
+      0.10778928748621182,
+      0.6032267800204347
+     ],
+     "txn_recall": 0.65,
+     "matches": 9,
+     "weighted_matches": 9.0,
+     "matches_per_day": 4.5,
+     "match_precision_typology": 0.2222222222222222,
+     "match_precision_typology_ci": [
+      0.0632237623122272,
+      0.5474166563271946
+     ],
+     "match_precision_laundering": 0.8888888888888888,
+     "match_precision_laundering_ci": [
+      0.5649937852319398,
+      0.9801096286728695
+     ],
+     "txn_precision_typology": 0.2765957446808511,
+     "txn_precision_laundering": 0.8652482269503546
+    },
+    {
+     "k": 12,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 3,
+     "attempt_recall": 0.3333333333333333,
+     "attempt_recall_ci": [
+      0.12058159868274292,
+      0.6458026525009103
+     ],
+     "txn_recall": 0.5641025641025641,
+     "matches": 7,
+     "weighted_matches": 7.0,
+     "matches_per_day": 3.5,
+     "match_precision_typology": 0.42857142857142855,
+     "match_precision_typology_ci": [
+      0.1582169222626268,
+      0.7495457695909742
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6456611570247934,
+      1.0
+     ],
+     "txn_precision_typology": 0.4074074074074074,
+     "txn_precision_laundering": 0.8981481481481481
+    },
+    {
+     "k": 12,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 15,
+     "attempt_recall": 0.3125,
+     "attempt_recall_ci": [
+      0.19945512167731494,
+      0.4533333725049633
+     ],
+     "txn_recall": 0.5847953216374269,
+     "matches": 1088,
+     "weighted_matches": 1088.0,
+     "matches_per_day": 60.44444444444444,
+     "match_precision_typology": 0.01011029411764706,
+     "match_precision_typology_ci": [
+      0.005654630713555396,
+      0.018013271297139196
+     ],
+     "match_precision_laundering": 0.034926470588235295,
+     "match_precision_laundering_ci": [
+      0.025550412858408044,
+      0.047575212690206335
+     ],
+     "txn_precision_typology": 0.0035202590910691028,
+     "txn_precision_laundering": 0.01133523427324251
+    },
+    {
+     "k": 13,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 7,
+     "attempt_recall": 0.2413793103448276,
+     "attempt_recall_ci": [
+      0.12218268185062132,
+      0.4210795221832869
+     ],
+     "txn_recall": 0.45588235294117646,
+     "matches": 707,
+     "weighted_matches": 707.0,
+     "matches_per_day": 117.83333333333333,
+     "match_precision_typology": 0.005657708628005658,
+     "match_precision_typology_ci": [
+      0.0022022712596988037,
+      0.014456292335903934
+     ],
+     "match_precision_laundering": 0.018387553041018388,
+     "match_precision_laundering_ci": [
+      0.010776659821535722,
+      0.031204000848858358
+     ],
+     "txn_precision_typology": 0.0022469738336272924,
+     "txn_precision_laundering": 0.007006692599482955
+    },
+    {
+     "k": 13,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 3,
+     "attempt_recall": 0.3,
+     "attempt_recall_ci": [
+      0.10778928748621182,
+      0.6032267800204347
+     ],
+     "txn_recall": 0.65,
+     "matches": 8,
+     "weighted_matches": 8.0,
+     "matches_per_day": 4.0,
+     "match_precision_typology": 0.25,
+     "match_precision_typology_ci": [
+      0.07147768885802765,
+      0.5907301208974108
+     ],
+     "match_precision_laundering": 0.875,
+     "match_precision_laundering_ci": [
+      0.5291051942301385,
+      0.9775830911367039
+     ],
+     "txn_precision_typology": 0.3046875,
+     "txn_precision_laundering": 0.8671875
+    },
+    {
+     "k": 13,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 3,
+     "attempt_recall": 0.3333333333333333,
+     "attempt_recall_ci": [
+      0.12058159868274292,
+      0.6458026525009103
+     ],
+     "txn_recall": 0.5641025641025641,
+     "matches": 6,
+     "weighted_matches": 6.0,
+     "matches_per_day": 3.0,
+     "match_precision_typology": 0.5,
+     "match_precision_typology_ci": [
+      0.1876128068994087,
+      0.8123871931005913
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6096569663469354,
+      1.0
+     ],
+     "txn_precision_typology": 0.4583333333333333,
+     "txn_precision_laundering": 0.8854166666666666
+    },
+    {
+     "k": 13,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 13,
+     "attempt_recall": 0.2708333333333333,
+     "attempt_recall_ci": [
+      0.16565803561632889,
+      0.40997234616201117
+     ],
+     "txn_recall": 0.5146198830409356,
+     "matches": 726,
+     "weighted_matches": 726.0,
+     "matches_per_day": 40.333333333333336,
+     "match_precision_typology": 0.012396694214876033,
+     "match_precision_typology_ci": [
+      0.006535339083757475,
+      0.023391154555410257
+     ],
+     "match_precision_laundering": 0.04269972451790634,
+     "match_precision_laundering_ci": [
+      0.030242335305527442,
+      0.059971212401262644
+     ],
+     "txn_precision_typology": 0.004222142257406741,
+     "txn_precision_laundering": 0.013362120666906561
+    },
+    {
+     "k": 14,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 7,
+     "attempt_recall": 0.2413793103448276,
+     "attempt_recall_ci": [
+      0.12218268185062132,
+      0.4210795221832869
+     ],
+     "txn_recall": 0.45588235294117646,
+     "matches": 497,
+     "weighted_matches": 497.0,
+     "matches_per_day": 82.83333333333333,
+     "match_precision_typology": 0.008048289738430584,
+     "match_precision_typology_ci": [
+      0.003134095229314929,
+      0.020509308194042872
+     ],
+     "match_precision_laundering": 0.02012072434607646,
+     "match_precision_laundering_ci": [
+      0.010965069882728846,
+      0.036638004622264346
+     ],
+     "txn_precision_typology": 0.0028857790051819905,
+     "txn_precision_laundering": 0.007757470444037609
+    },
+    {
+     "k": 14,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 2,
+     "attempt_recall": 0.2,
+     "attempt_recall_ci": [
+      0.05668094798069332,
+      0.5098431532792765
+     ],
+     "txn_recall": 0.43333333333333335,
+     "matches": 6,
+     "weighted_matches": 6.0,
+     "matches_per_day": 3.0,
+     "match_precision_typology": 0.16666666666666666,
+     "match_precision_typology_ci": [
+      0.030052585871730285,
+      0.563509436563646
+     ],
+     "match_precision_laundering": 0.8333333333333334,
+     "match_precision_laundering_ci": [
+      0.4364905634363539,
+      0.9699474141282696
+     ],
+     "txn_precision_typology": 0.2549019607843137,
+     "txn_precision_laundering": 0.8333333333333334
+    },
+    {
+     "k": 14,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 3,
+     "attempt_recall": 0.3333333333333333,
+     "attempt_recall_ci": [
+      0.12058159868274292,
+      0.6458026525009103
+     ],
+     "txn_recall": 0.5641025641025641,
+     "matches": 5,
+     "weighted_matches": 5.0,
+     "matches_per_day": 2.5,
+     "match_precision_typology": 0.6,
+     "match_precision_typology_ci": [
+      0.23071993220883702,
+      0.8823817688407467
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.565508505247919,
+      1.0000000000000002
+     ],
+     "txn_precision_typology": 0.55,
+     "txn_precision_laundering": 0.9125
+    },
+    {
+     "k": 14,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 12,
+     "attempt_recall": 0.25,
+     "attempt_recall_ci": [
+      0.1492048880971003,
+      0.3878464374792707
+     ],
+     "txn_recall": 0.4766081871345029,
+     "matches": 512,
+     "weighted_matches": 512.0,
+     "matches_per_day": 28.444444444444443,
+     "match_precision_typology": 0.015625,
+     "match_precision_typology_ci": [
+      0.00793812955919791,
+      0.03052639133248667
+     ],
+     "match_precision_laundering": 0.046875,
+     "match_precision_laundering_ci": [
+      0.03169923425365585,
+      0.06879983367727488
+     ],
+     "txn_precision_typology": 0.005020327707281015,
+     "txn_precision_laundering": 0.014352593322656154
+    },
+    {
+     "k": 15,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 5,
+     "attempt_recall": 0.1724137931034483,
+     "attempt_recall_ci": [
+      0.07597745271479929,
+      0.34548800572815114
+     ],
+     "txn_recall": 0.3480392156862745,
+     "matches": 340,
+     "weighted_matches": 340.0,
+     "matches_per_day": 56.666666666666664,
+     "match_precision_typology": 0.008823529411764706,
+     "match_precision_typology_ci": [
+      0.0030051901569739924,
+      0.02561729182310055
+     ],
+     "match_precision_laundering": 0.01764705882352941,
+     "match_precision_laundering_ci": [
+      0.008112159156970831,
+      0.037960218356395785
+     ],
+     "txn_precision_typology": 0.002862672365131844,
+     "txn_precision_laundering": 0.006813966615595517
+    },
+    {
+     "k": 15,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 1,
+     "attempt_recall": 0.1,
+     "attempt_recall_ci": [
+      0.01787574951572113,
+      0.4041563854975721
+     ],
+     "txn_recall": 0.2,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 0.0,
+     "match_precision_typology_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "match_precision_laundering": 0.75,
+     "match_precision_laundering_ci": [
+      0.30063605244263664,
+      0.9544139373553638
+     ],
+     "txn_precision_typology": 0.1643835616438356,
+     "txn_precision_laundering": 0.7945205479452054
+    },
+    {
+     "k": 15,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 2,
+     "attempt_recall": 0.2222222222222222,
+     "attempt_recall_ci": [
+      0.0632237623122272,
+      0.5474166563271946
+     ],
+     "txn_recall": 0.3974358974358974,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 0.5,
+     "match_precision_typology_ci": [
+      0.15003570882017145,
+      0.8499642911798285
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "txn_precision_typology": 0.4696969696969697,
+     "txn_precision_laundering": 0.9090909090909091
+    },
+    {
+     "k": 15,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 8,
+     "attempt_recall": 0.16666666666666666,
+     "attempt_recall_ci": [
+      0.08695410039453222,
+      0.29578100037396254
+     ],
+     "txn_recall": 0.3333333333333333,
+     "matches": 350,
+     "weighted_matches": 350.0,
+     "matches_per_day": 19.444444444444443,
+     "match_precision_typology": 0.014285714285714285,
+     "match_precision_typology_ci": [
+      0.006116941044495637,
+      0.03300112760543133
+     ],
+     "match_precision_laundering": 0.04285714285714286,
+     "match_precision_laundering_ci": [
+      0.026141143409777193,
+      0.06949939179015406
+     ],
+     "txn_precision_typology": 0.004565112926477655,
+     "txn_precision_laundering": 0.012694217523626462
+    },
+    {
+     "k": 16,
+     "period": "train",
+     "attempts": 29,
+     "attempts_detected": 5,
+     "attempt_recall": 0.1724137931034483,
+     "attempt_recall_ci": [
+      0.07597745271479929,
+      0.34548800572815114
+     ],
+     "txn_recall": 0.3480392156862745,
+     "matches": 253,
+     "weighted_matches": 253.0,
+     "matches_per_day": 42.166666666666664,
+     "match_precision_typology": 0.011857707509881422,
+     "match_precision_typology_ci": [
+      0.004040659836333482,
+      0.03427712046093923
+     ],
+     "match_precision_laundering": 0.019762845849802372,
+     "match_precision_laundering_ci": [
+      0.00847020280910235,
+      0.04542137861695946
+     ],
+     "txn_precision_typology": 0.0034078909474896803,
+     "txn_precision_laundering": 0.006191801862340405
+    },
+    {
+     "k": 16,
+     "period": "val",
+     "attempts": 10,
+     "attempts_detected": 1,
+     "attempt_recall": 0.1,
+     "attempt_recall_ci": [
+      0.01787574951572113,
+      0.4041563854975721
+     ],
+     "txn_recall": 0.2,
+     "matches": 2,
+     "weighted_matches": 2.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 0.0,
+     "match_precision_typology_ci": [
+      0.0,
+      0.6576280471103807
+     ],
+     "match_precision_laundering": 0.5,
+     "match_precision_laundering_ci": [
+      0.09452865480086611,
+      0.905471345199134
+     ],
+     "txn_precision_typology": 0.2857142857142857,
+     "txn_precision_laundering": 0.6666666666666666
+    },
+    {
+     "k": 16,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 1,
+     "attempt_recall": 0.1111111111111111,
+     "attempt_recall_ci": [
+      0.019890371327130518,
+      0.4350062147680602
+     ],
+     "txn_recall": 0.20512820512820512,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.8,
+     "txn_precision_laundering": 0.8
+    },
+    {
+     "k": 16,
+     "period": "all",
+     "attempts": 48,
+     "attempts_detected": 7,
+     "attempt_recall": 0.14583333333333334,
+     "attempt_recall_ci": [
+      0.07248157413793963,
+      0.27167447042858606
+     ],
+     "txn_recall": 0.2894736842105263,
+     "matches": 256,
+     "weighted_matches": 256.0,
+     "matches_per_day": 14.222222222222221,
+     "match_precision_typology": 0.015625,
+     "match_precision_typology_ci": [
+      0.006092499659462421,
+      0.039479879820959504
+     ],
+     "match_precision_laundering": 0.02734375,
+     "match_precision_laundering_ci": [
+      0.013306986698200709,
+      0.055356383601243266
+     ],
+     "txn_precision_typology": 0.004737748851454824,
+     "txn_precision_laundering": 0.008279096477794793
+    }
+   ],
+   "chosen_k": 16,
+   "by_length": {},
+   "runtime": {
+    "scan_seconds": 23.3,
+    "workers": 4,
+    "min_degree_floor": 3,
+    "start_accounts": 185993,
+    "skipped_by_degree_cap": 0,
+    "rows": 53036,
+    "truncated_rows": 15
+   },
+   "anchored_latency": {
+    "p50_ms": 2.181383999982245,
+    "p95_ms": 4.9130379999496645,
+    "max_ms": 7.605083000044033
+   }
+  },
+  "cycle": {
+   "sweep": [
+    {
+     "k": 2,
+     "period": "train",
+     "attempts": 36,
+     "attempts_detected": 24,
+     "attempt_recall": 0.6666666666666666,
+     "attempt_recall_ci": [
+      0.5033369709296683,
+      0.7978557522541395
+     ],
+     "txn_recall": 0.3954802259887006,
+     "matches": 1536,
+     "weighted_matches": 5982.0,
+     "matches_per_day": 997.0,
+     "match_precision_typology": 0.05600133734536944,
+     "match_precision_typology_ci": [
+      0.04876132398253067,
+      0.06474334227216304
+     ],
+     "match_precision_laundering": 0.229020394516884,
+     "match_precision_laundering_ci": [
+      0.20490880253766852,
+      0.2590573792990426
+     ],
+     "txn_precision_typology": 0.13837638376383765,
+     "txn_precision_laundering": 0.45202952029520294
+    },
+    {
+     "k": 2,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 6,
+     "attempt_recall": 0.6666666666666666,
+     "attempt_recall_ci": [
+      0.35419734749908977,
+      0.8794184013172571
+     ],
+     "txn_recall": 0.4772727272727273,
+     "matches": 264,
+     "weighted_matches": 1214.0,
+     "matches_per_day": 607.0,
+     "match_precision_typology": 0.03789126853377265,
+     "match_precision_typology_ci": [
+      0.026695488202712624,
+      0.052736421306085905
+     ],
+     "match_precision_laundering": 0.1696869851729819,
+     "match_precision_laundering_ci": [
+      0.1331401446222793,
+      0.22090051769549818
+     ],
+     "txn_precision_typology": 0.14948453608247422,
+     "txn_precision_laundering": 0.5773195876288659
+    },
+    {
+     "k": 2,
+     "period": "test",
+     "attempts": 9,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4444444444444444,
+     "attempt_recall_ci": [
+      0.188775429471914,
+      0.7333526542559703
+     ],
+     "txn_recall": 0.25757575757575757,
+     "matches": 99,
+     "weighted_matches": 251.0,
+     "matches_per_day": 125.5,
+     "match_precision_typology": 0.07171314741035857,
+     "match_precision_typology_ci": [
+      0.03460207612456748,
+      0.1371814389989572
+     ],
+     "match_precision_laundering": 0.36254980079681276,
+     "match_precision_laundering_ci": [
+      0.24855491329479767,
+      0.6153846153846154
+     ],
+     "txn_precision_typology": 0.2073170731707317,
+     "txn_precision_laundering": 0.7682926829268293
+    },
+    {
+     "k": 2,
+     "period": "all",
+     "attempts": 54,
+     "attempts_detected": 34,
+     "attempt_recall": 0.6296296296296297,
+     "attempt_recall_ci": [
+      0.4962722279108102,
+      0.745768102923745
+     ],
+     "txn_recall": 0.37630662020905925,
+     "matches": 1910,
+     "weighted_matches": 7458.0,
+     "matches_per_day": 414.3333333333333,
+     "match_precision_typology": 0.05349959774738536,
+     "match_precision_typology_ci": [
+      0.04737143127408807,
+      0.06073071719430827
+     ],
+     "match_precision_laundering": 0.22499329578975596,
+     "match_precision_laundering_ci": [
+      0.20276707777794556,
+      0.25007090389015213
+     ],
+     "txn_precision_typology": 0.15494978479196556,
+     "txn_precision_laundering": 0.44619799139167865
+    }
+   ],
+   "chosen_k": 2,
+   "by_length": {
+    "2": {
+     "k": 2,
+     "period": "all",
+     "attempts": 54,
+     "attempts_detected": 17,
+     "attempt_recall": 0.3148148148148148,
+     "attempt_recall_ci": [
+      0.20679114289098216,
+      0.44743695591679633
+     ],
+     "txn_recall": 0.13937282229965156,
+     "matches": 1126,
+     "weighted_matches": 6560.0,
+     "matches_per_day": 364.44444444444446,
+     "match_precision_typology": 0.03399390243902439,
+     "match_precision_typology_ci": [
+      0.028610195935038506,
+      0.03997671534658783
+     ],
+     "match_precision_laundering": 0.13932926829268294,
+     "match_precision_laundering_ci": [
+      0.12177963718183098,
+      0.16018118928810662
+     ],
+     "txn_precision_typology": 0.0676818950930626,
+     "txn_precision_laundering": 0.3942470389170897
+    },
+    "3": {
+     "k": 3,
+     "period": "all",
+     "attempts": 54,
+     "attempts_detected": 11,
+     "attempt_recall": 0.2037037037037037,
+     "attempt_recall_ci": [
+      0.11773934086585382,
+      0.32902561722659174
+     ],
+     "txn_recall": 0.1289198606271777,
+     "matches": 437,
+     "weighted_matches": 551.0,
+     "matches_per_day": 30.61111111111111,
+     "match_precision_typology": 0.0998185117967332,
+     "match_precision_typology_ci": [
+      0.07192583732057417,
+      0.13255360623781676
+     ],
+     "match_precision_laundering": 0.7658802177858439,
+     "match_precision_laundering_ci": [
+      0.6501547987616099,
+      0.8989999999999999
+     ],
+     "txn_precision_typology": 0.21764705882352942,
+     "txn_precision_laundering": 0.8411764705882353
+    },
+    "4": {
+     "k": 4,
+     "period": "all",
+     "attempts": 54,
+     "attempts_detected": 7,
+     "attempt_recall": 0.12962962962962962,
+     "attempt_recall_ci": [
+      0.06423639229487982,
+      0.2442198053206771
+     ],
+     "txn_recall": 0.10104529616724739,
+     "matches": 305,
+     "weighted_matches": 305.0,
+     "matches_per_day": 16.944444444444443,
+     "match_precision_typology": 0.32786885245901637,
+     "match_precision_typology_ci": [
+      0.27761032893814364,
+      0.3824095647549339
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.9875612611772506,
+      1.0
+     ],
+     "txn_precision_typology": 0.29292929292929293,
+     "txn_precision_laundering": 0.9393939393939394
+    },
+    "5": {
+     "k": 5,
+     "period": "all",
+     "attempts": 54,
+     "attempts_detected": 4,
+     "attempt_recall": 0.07407407407407407,
+     "attempt_recall_ci": [
+      0.029181055323684167,
+      0.17554357193420633
+     ],
+     "txn_recall": 0.06620209059233449,
+     "matches": 20,
+     "weighted_matches": 20.0,
+     "matches_per_day": 1.1111111111111112,
+     "match_precision_typology": 0.75,
+     "match_precision_typology_ci": [
+      0.5312949900419365,
+      0.888139947210597
+     ],
+     "match_precision_laundering": 0.75,
+     "match_precision_laundering_ci": [
+      0.5312949900419365,
+      0.888139947210597
+     ],
+     "txn_precision_typology": 0.76,
+     "txn_precision_laundering": 0.8
+    },
+    "6": {
+     "k": 6,
+     "period": "all",
+     "attempts": 54,
+     "attempts_detected": 2,
+     "attempt_recall": 0.037037037037037035,
+     "attempt_recall_ci": [
+      0.010216153585413053,
+      0.12535409343403314
+     ],
+     "txn_recall": 0.03832752613240418,
+     "matches": 22,
+     "weighted_matches": 22.0,
+     "matches_per_day": 1.2222222222222223,
+     "match_precision_typology": 0.2727272727272727,
+     "match_precision_typology_ci": [
+      0.13150582015814438,
+      0.48152123699001975
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.8513404742740388,
+      1.0000000000000002
+     ],
+     "txn_precision_typology": 0.4074074074074074,
+     "txn_precision_laundering": 0.6296296296296297
+    }
+   },
+   "runtime": {
+    "scan_seconds": 395.1,
+    "workers": 4,
+    "min_degree_floor": 2,
+    "start_accounts": 20378,
+    "skipped_by_degree_cap": 0,
+    "rows": 1910,
+    "truncated_rows": 0,
+    "cycle_forced_accounts": 270,
+    "cycle_sampled_accounts": 20108,
+    "cycle_other_eligible_accounts": 402161,
+    "cycle_sample_rate": 0.05,
+    "cycle_forced_ids": [
+     "1-800109820",
+     "1-8019C00E0",
+     "1-80C707860",
+     "10-8003EBFF0",
+     "10-8005F0660",
+     "10-8060EC5E0",
+     "10-806194950",
+     "10057-803DE1580",
+     "10232-808FADF50",
+     "1024-8009FD760",
+     "10441-80B964800",
+     "1047-811F41AC0",
+     "10709-80692A790",
+     "11-8000EFAF0",
+     "11-8001AE260",
+     "11-80022DF30",
+     "110603-809936360",
+     "11107-80171C720",
+     "111312-8045732A0",
+     "111312-8046CBEE0",
+     "112064-8049EE130",
+     "1124-8079EC940",
+     "112497-80543A870",
+     "113060-805AD2D20",
+     "113935-807B6EA00",
+     "114590-8056BC280",
+     "116-80E5C0180",
+     "116715-80D41E7A0",
+     "116843-8064773A0",
+     "117143-806ABE0A0",
+     "118-811A67510",
+     "118-811B6E170",
+     "118-811B9B110",
+     "118-812D06150",
+     "11852-8088A4AE0",
+     "119-811C597B0",
+     "119-811DCA9B0",
+     "119-81235E8B0",
+     "119-812A09CF0",
+     "11974-8011D4F20",
+     "119880-8078AF360",
+     "12-800052EF0",
+     "12-800063D30",
+     "12-80010D740",
+     "12-80BEC8340",
+     "120193-80C2E7860",
+     "121303-80BDDEE60",
+     "123288-80C3B54A0",
+     "1241-801774BC0",
+     "1241-8040A5960",
+     "1244-8019E4030",
+     "125906-80E11E6A0",
+     "12719-807214430",
+     "12735-80150CB00",
+     "127593-80A3DE9A0",
+     "1292-800DF7070",
+     "1299-8010F8CE0",
+     "13057-80DED0520",
+     "130637-80D286160",
+     "13083-8025EF980",
+     "13083-803CF7A80",
+     "13145-8019225A0",
+     "13154-8122474B0",
+     "132523-80CA77970",
+     "13264-8022CFEB0",
+     "1362-8003A56A0",
+     "1362-800463160",
+     "13917-80BB54BC0",
+     "14-8035765E0",
+     "14-81016E050",
+     "14077-8017C4780",
+     "1411-800BFED10",
+     "1412-801434090",
+     "1420-800A624A0",
+     "1420-800F5BCB0",
+     "142836-811243150",
+     "14290-801B949C0",
+     "14387-808718090",
+     "14549-806D31C80",
+     "1457-800FF9AA0",
+     "1467-800728800",
+     "1467-8013C4030",
+     "14766-805C42580",
+     "148016-811F4AF40",
+     "148016-811FCA7B0",
+     "148350-811FFF630",
+     "148350-812D0C3C0",
+     "148389-811EDAA30",
+     "1502-80063B6D0",
+     "1502-8014063B0",
+     "150240-812D22980",
+     "1522-8012F9500",
+     "1522-802126270",
+     "15231-80266F880",
+     "15231-803A568D0",
+     "15231-8042E41B0",
+     "15447-80E0555C0",
+     "1547-8002E86B0",
+     "1547-8018245C0",
+     "15747-80F95BC50",
+     "15863-8029A03B0",
+     "1601-808FE2E00",
+     "16109-803E47E50",
+     "16224-8052D0490",
+     "16224-809E8F160",
+     "16388-8026F0EF0",
+     "16643-8042BFA00",
+     "1665-8005A25A0",
+     "1665-801C602A0",
+     "1674-80072E610",
+     "1674-801309540",
+     "1686-8010D33A0",
+     "1686-80113D5D0",
+     "16927-806B12730",
+     "16941-811B16940",
+     "17222-8033ACE30",
+     "17222-8041EDC70",
+     "1729-800478690",
+     "1729-80087A9A0",
+     "17321-809F265F0",
+     "17400-80DFAB280",
+     "17401-80D179410",
+     "17554-806B5EBC0",
+     "17610-806C30AA0",
+     "17729-80720B3B0",
+     "17753-806D399E0",
+     "17854-811AF2F80",
+     "18067-80307A9E0",
+     "18200-803118000",
+     "18511-80C813A70",
+     "18819-805B9B260",
+     "19535-806A570E0",
+     "19740-80E93E900",
+     "20-80010ECB0",
+     "20-80016A6A0",
+     "20-80032F6C0",
+     "20-801A29950",
+     "20-80BC62F10",
+     "211-80A451570",
+     "21174-800776AF0",
+     "212789-804EFC300",
+     "212789-805CA3750",
+     "213737-805494C30",
+     "214529-80567CFE0",
+     "214615-80E9CE540",
+     "21575-800EC1750",
+     "215803-806CBBE20",
+     "217-80FD27570",
+     "217096-8062E09A0",
+     "217125-8073CD950",
+     "21813-80ECAB9A0",
+     "21831-800D7F3B0",
+     "21831-807BFE2C0",
+     "21918-801112050",
+     "22-800060E60",
+     "22-8078DC6E0",
+     "220-802AB9080",
+     "220504-8087D80F0",
+     "220541-8083C1550",
+     "220888-808112D30",
+     "220888-80EBD88F0",
+     "22091-80846C890",
+     "221130-80BDA4A90",
+     "221374-80854F3A0",
+     "22164-802528AE0",
+     "222-811B83280",
+     "222-811D80C30",
+     "222-812D127D0",
+     "222268-8083A8800",
+     "222268-8087B9410",
+     "223-8119F8CC0",
+     "223-811B86440",
+     "223-811EDA940",
+     "223-812D1A410",
+     "223645-80FBCC760",
+     "227143-80C9CEC30",
+     "227786-80E47F580",
+     "228101-80B0C3F40",
+     "22828-8011150C0",
+     "23-8000FE1F0",
+     "23-80016A830",
+     "23-8002BCFF0",
+     "23-8102CA2C0",
+     "231004-80DDC3890",
+     "231490-80E736F40",
+     "231744-80BE84A00",
+     "233168-80C11E710",
+     "234222-80DCF9990",
+     "235551-80D59FF50",
+     "236746-80F2C2FA0",
+     "23691-8021353D0",
+     "23833-80426FC30",
+     "23842-804DE3CB0",
+     "23842-804EE25D0",
+     "239453-80E57ABE0",
+     "239604-80F034CC0",
+     "239692-80EA93ED0",
+     "240229-80F025640",
+     "24032-80C90D1D0",
+     "240774-80EDF8C80",
+     "240971-80EEC7720",
+     "2439-80604C300",
+     "2454-806E8ADD0",
+     "24811-80B8C9580",
+     "24856-8090E8EB0",
+     "249118-811F76830",
+     "249176-81235EC40",
+     "25075-804E71900",
+     "25113-8095F9B40",
+     "251264-812D1B280",
+     "25536-8043410B0",
+     "25547-8034D1800",
+     "25637-808FC9C70",
+     "25960-80AC28E60",
+     "2627-80EEAF1E0",
+     "27-80BE74FC0",
+     "27103-80F93F560",
+     "28183-807341220",
+     "28183-8093F1270",
+     "2824-801DAF060",
+     "2824-805DFF260",
+     "28255-804D7E820",
+     "2843-801F694E0",
+     "2843-80FBDD530",
+     "28531-80A709C90",
+     "28627-805565C40",
+     "28628-80ACEE280",
+     "28663-80A976860",
+     "28693-80DE5AFC0",
+     "29-80CF37D80",
+     "29069-807CD84A0",
+     "2915-800AEDA60",
+     "2915-8069EB270",
+     "29191-8114B6040",
+     "3-8049DD1C0",
+     "31149-80EB13650",
+     "3149-8013DB9A0",
+     "3149-8032FADC0",
+     "3149-808582E80",
+     "32564-80C1EB8B0",
+     "3335-8015A6530",
+     "3489-8014C0730",
+     "3698-80D0D5F80",
+     "40064-80EE582B0",
+     "410-80023E0E0",
+     "410-800248110",
+     "4242-805A06820",
+     "4503-811A9BD00",
+     "4726-80E12A290",
+     "48308-811E3C9F0",
+     "48308-811ED7DF0",
+     "48309-811C599A0",
+     "48309-81235EAA0",
+     "49365-812A09D40",
+     "5-800093C80",
+     "5-808406960",
+     "50202-812D129C0",
+     "50528-812D0C600",
+     "513-801771410",
+     "513-8027C1CE0",
+     "5425-807982750",
+     "5464-802125640",
+     "5836-804853540",
+     "6179-807CF4100",
+     "701-8004257C0",
+     "701-80408AC50",
+     "71-804ABCE90",
+     "795-80BAEB330",
+     "9417-8037EB780",
+     "9679-8040FAF80"
+    ]
+   },
+   "anchored_latency": {
+    "p50_ms": 3.7403190000304676,
+    "p95_ms": 543.5371154999756,
+    "max_ms": 67046.13542499987
+   }
+  },
+  "scatter_gather": {
+   "sweep": [
+    {
+     "k": 2,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 17,
+     "attempt_recall": 0.68,
+     "attempt_recall_ci": [
+      0.48409913734576715,
+      0.8279501248310885
+     ],
+     "txn_recall": 0.8444444444444444,
+     "matches": 2216,
+     "weighted_matches": 2216.0,
+     "matches_per_day": 369.3333333333333,
+     "match_precision_typology": 0.007671480144404332,
+     "match_precision_typology_ci": [
+      0.004795202020434638,
+      0.012251780070539781
+     ],
+     "match_precision_laundering": 0.014891696750902527,
+     "match_precision_laundering_ci": [
+      0.010623160822718474,
+      0.020839264244007012
+     ],
+     "txn_precision_typology": 0.03197307530500631,
+     "txn_precision_laundering": 0.04049221708035339
+    },
+    {
+     "k": 2,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 8,
+     "attempt_recall": 0.8888888888888888,
+     "attempt_recall_ci": [
+      0.5649937852319398,
+      0.9801096286728695
+     ],
+     "txn_recall": 0.9466666666666667,
+     "matches": 134,
+     "weighted_matches": 134.0,
+     "matches_per_day": 67.0,
+     "match_precision_typology": 0.05970149253731343,
+     "match_precision_typology_ci": [
+      0.03055866769359481,
+      0.1133862662015428
+     ],
+     "match_precision_laundering": 0.08208955223880597,
+     "match_precision_laundering_ci": [
+      0.04645384604066764,
+      0.14101931155471722
+     ],
+     "txn_precision_typology": 0.25539568345323743,
+     "txn_precision_laundering": 0.2841726618705036
+    },
+    {
+     "k": 2,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2365895936154873,
+      0.7634104063845127
+     ],
+     "txn_recall": 0.8189655172413793,
+     "matches": 16,
+     "weighted_matches": 16.0,
+     "matches_per_day": 8.0,
+     "match_precision_typology": 0.375,
+     "match_precision_typology_ci": [
+      0.18480982554752803,
+      0.6135935290206519
+     ],
+     "match_precision_laundering": 0.4375,
+     "match_precision_laundering_ci": [
+      0.2309836333518552,
+      0.6682180439322348
+     ],
+     "txn_precision_typology": 0.6209150326797386,
+     "txn_precision_laundering": 0.6601307189542484
+    },
+    {
+     "k": 2,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 30,
+     "attempt_recall": 0.6818181818181818,
+     "attempt_recall_ci": [
+      0.5344282746687306,
+      0.8000087006832642
+     ],
+     "txn_recall": 0.8642172523961661,
+     "matches": 2366,
+     "weighted_matches": 2366.0,
+     "matches_per_day": 131.44444444444446,
+     "match_precision_typology": 0.013102282333051564,
+     "match_precision_typology_ci": [
+      0.009245707539713675,
+      0.01853741518038711
+     ],
+     "match_precision_laundering": 0.021555367709213864,
+     "match_precision_laundering_ci": [
+      0.0164326077458425,
+      0.0282292802048121
+     ],
+     "txn_precision_typology": 0.0530236205037734,
+     "txn_precision_laundering": 0.06262863863569539
+    },
+    {
+     "k": 3,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 15,
+     "attempt_recall": 0.6,
+     "attempt_recall_ci": [
+      0.4073912778512734,
+      0.7659694233580908
+     ],
+     "txn_recall": 0.8222222222222222,
+     "matches": 49,
+     "weighted_matches": 49.0,
+     "matches_per_day": 8.166666666666666,
+     "match_precision_typology": 0.3469387755102041,
+     "match_precision_typology_ci": [
+      0.22924209609314436,
+      0.48689064780560204
+     ],
+     "match_precision_laundering": 0.3469387755102041,
+     "match_precision_laundering_ci": [
+      0.22924209609314436,
+      0.48689064780560204
+     ],
+     "txn_precision_typology": 0.5461254612546126,
+     "txn_precision_laundering": 0.5479704797047971
+    },
+    {
+     "k": 3,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 8,
+     "attempt_recall": 0.8888888888888888,
+     "attempt_recall_ci": [
+      0.5649937852319398,
+      0.9801096286728695
+     ],
+     "txn_recall": 0.9466666666666667,
+     "matches": 26,
+     "weighted_matches": 26.0,
+     "matches_per_day": 13.0,
+     "match_precision_typology": 0.3076923076923077,
+     "match_precision_typology_ci": [
+      0.1650112093979267,
+      0.4998861151423124
+     ],
+     "match_precision_laundering": 0.38461538461538464,
+     "match_precision_laundering_ci": [
+      0.22428359511834425,
+      0.5746547996057992
+     ],
+     "txn_precision_typology": 0.5991561181434599,
+     "txn_precision_laundering": 0.6455696202531646
+    },
+    {
+     "k": 3,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 5,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2365895936154873,
+      0.7634104063845127
+     ],
+     "txn_recall": 0.8103448275862069,
+     "matches": 5,
+     "weighted_matches": 5.0,
+     "matches_per_day": 2.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.565508505247919,
+      1.0000000000000002
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.565508505247919,
+      1.0000000000000002
+     ],
+     "txn_precision_typology": 0.8468468468468469,
+     "txn_precision_laundering": 0.8468468468468469
+    },
+    {
+     "k": 3,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 28,
+     "attempt_recall": 0.6363636363636364,
+     "attempt_recall_ci": [
+      0.4886610727889105,
+      0.7621666587250856
+     ],
+     "txn_recall": 0.8498402555910544,
+     "matches": 80,
+     "weighted_matches": 80.0,
+     "matches_per_day": 4.444444444444445,
+     "match_precision_typology": 0.375,
+     "match_precision_typology_ci": [
+      0.2769401625800478,
+      0.484514771486096
+     ],
+     "match_precision_laundering": 0.4,
+     "match_precision_laundering_ci": [
+      0.29961659273441493,
+      0.5095473545185001
+     ],
+     "txn_precision_typology": 0.597752808988764,
+     "txn_precision_laundering": 0.6112359550561798
+    },
+    {
+     "k": 4,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 13,
+     "attempt_recall": 0.52,
+     "attempt_recall_ci": [
+      0.3349821795314731,
+      0.6996899607103999
+     ],
+     "txn_recall": 0.7888888888888889,
+     "matches": 16,
+     "weighted_matches": 16.0,
+     "matches_per_day": 2.6666666666666665,
+     "match_precision_typology": 0.9375,
+     "match_precision_typology_ci": [
+      0.7167073163197013,
+      0.9888809426916687
+     ],
+     "match_precision_laundering": 0.9375,
+     "match_precision_laundering_ci": [
+      0.7167073163197013,
+      0.9888809426916687
+     ],
+     "txn_precision_typology": 0.8632218844984803,
+     "txn_precision_laundering": 0.8632218844984803
+    },
+    {
+     "k": 4,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 7,
+     "attempt_recall": 0.7777777777777778,
+     "attempt_recall_ci": [
+      0.4525833436728054,
+      0.9367762376877727
+     ],
+     "txn_recall": 0.9066666666666666,
+     "matches": 9,
+     "weighted_matches": 9.0,
+     "matches_per_day": 4.5,
+     "match_precision_typology": 0.7777777777777778,
+     "match_precision_typology_ci": [
+      0.4525833436728054,
+      0.9367762376877727
+     ],
+     "match_precision_laundering": 0.8888888888888888,
+     "match_precision_laundering_ci": [
+      0.5649937852319398,
+      0.9801096286728695
+     ],
+     "txn_precision_typology": 0.8395061728395061,
+     "txn_precision_laundering": 0.8888888888888888
+    },
+    {
+     "k": 4,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4,
+     "attempt_recall_ci": [
+      0.16817758120350967,
+      0.6873304525498135
+     ],
+     "txn_recall": 0.7586206896551724,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "txn_precision_typology": 0.8461538461538461,
+     "txn_precision_laundering": 0.8461538461538461
+    },
+    {
+     "k": 4,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 24,
+     "attempt_recall": 0.5454545454545454,
+     "attempt_recall_ci": [
+      0.4006593217065349,
+      0.6829499221314638
+     ],
+     "txn_recall": 0.8115015974440895,
+     "matches": 29,
+     "weighted_matches": 29.0,
+     "matches_per_day": 1.6111111111111112,
+     "match_precision_typology": 0.896551724137931,
+     "match_precision_typology_ci": [
+      0.7361455275293085,
+      0.9641857596186989
+     ],
+     "match_precision_laundering": 0.9310344827586207,
+     "match_precision_laundering_ci": [
+      0.7803505240414808,
+      0.9808791359020056
+     ],
+     "txn_precision_typology": 0.853781512605042,
+     "txn_precision_laundering": 0.8672268907563025
+    },
+    {
+     "k": 5,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 13,
+     "attempt_recall": 0.52,
+     "attempt_recall_ci": [
+      0.3349821795314731,
+      0.6996899607103999
+     ],
+     "txn_recall": 0.7888888888888889,
+     "matches": 15,
+     "weighted_matches": 15.0,
+     "matches_per_day": 2.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.7961107336956521,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.7961107336956521,
+      1.0
+     ],
+     "txn_precision_typology": 0.8847352024922118,
+     "txn_precision_laundering": 0.8847352024922118
+    },
+    {
+     "k": 5,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 7,
+     "attempt_recall": 0.7777777777777778,
+     "attempt_recall_ci": [
+      0.4525833436728054,
+      0.9367762376877727
+     ],
+     "txn_recall": 0.9066666666666666,
+     "matches": 7,
+     "weighted_matches": 7.0,
+     "matches_per_day": 3.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.6456611570247934,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6456611570247934,
+      1.0
+     ],
+     "txn_precision_typology": 0.9315068493150684,
+     "txn_precision_laundering": 0.9315068493150684
+    },
+    {
+     "k": 5,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4,
+     "attempt_recall_ci": [
+      0.16817758120350967,
+      0.6873304525498135
+     ],
+     "txn_recall": 0.7586206896551724,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "txn_precision_typology": 0.8461538461538461,
+     "txn_precision_laundering": 0.8461538461538461
+    },
+    {
+     "k": 5,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 24,
+     "attempt_recall": 0.5454545454545454,
+     "attempt_recall_ci": [
+      0.4006593217065349,
+      0.6829499221314638
+     ],
+     "txn_recall": 0.8115015974440895,
+     "matches": 26,
+     "weighted_matches": 26.0,
+     "matches_per_day": 1.4444444444444444,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.8712669561953783,
+      1.0000000000000002
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.8712669561953783,
+      1.0000000000000002
+     ],
+     "txn_precision_typology": 0.8896672504378283,
+     "txn_precision_laundering": 0.8896672504378283
+    },
+    {
+     "k": 6,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 13,
+     "attempt_recall": 0.52,
+     "attempt_recall_ci": [
+      0.3349821795314731,
+      0.6996899607103999
+     ],
+     "txn_recall": 0.7888888888888889,
+     "matches": 15,
+     "weighted_matches": 15.0,
+     "matches_per_day": 2.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.7961107336956521,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.7961107336956521,
+      1.0
+     ],
+     "txn_precision_typology": 0.8847352024922118,
+     "txn_precision_laundering": 0.8847352024922118
+    },
+    {
+     "k": 6,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 7,
+     "attempt_recall": 0.7777777777777778,
+     "attempt_recall_ci": [
+      0.4525833436728054,
+      0.9367762376877727
+     ],
+     "txn_recall": 0.9066666666666666,
+     "matches": 7,
+     "weighted_matches": 7.0,
+     "matches_per_day": 3.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.6456611570247934,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6456611570247934,
+      1.0
+     ],
+     "txn_precision_typology": 0.9315068493150684,
+     "txn_precision_laundering": 0.9315068493150684
+    },
+    {
+     "k": 6,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4,
+     "attempt_recall_ci": [
+      0.16817758120350967,
+      0.6873304525498135
+     ],
+     "txn_recall": 0.7586206896551724,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "txn_precision_typology": 0.8461538461538461,
+     "txn_precision_laundering": 0.8461538461538461
+    },
+    {
+     "k": 6,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 24,
+     "attempt_recall": 0.5454545454545454,
+     "attempt_recall_ci": [
+      0.4006593217065349,
+      0.6829499221314638
+     ],
+     "txn_recall": 0.8115015974440895,
+     "matches": 26,
+     "weighted_matches": 26.0,
+     "matches_per_day": 1.4444444444444444,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.8712669561953783,
+      1.0000000000000002
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.8712669561953783,
+      1.0000000000000002
+     ],
+     "txn_precision_typology": 0.8896672504378283,
+     "txn_precision_laundering": 0.8896672504378283
+    },
+    {
+     "k": 7,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 12,
+     "attempt_recall": 0.48,
+     "attempt_recall_ci": [
+      0.30031003928960015,
+      0.665017820468527
+     ],
+     "txn_recall": 0.7222222222222222,
+     "matches": 13,
+     "weighted_matches": 13.0,
+     "matches_per_day": 2.1666666666666665,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.7718981569447084,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.7718981569447084,
+      1.0
+     ],
+     "txn_precision_typology": 0.8843537414965986,
+     "txn_precision_laundering": 0.8843537414965986
+    },
+    {
+     "k": 7,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4444444444444444,
+     "attempt_recall_ci": [
+      0.188775429471914,
+      0.7333526542559703
+     ],
+     "txn_recall": 0.6666666666666666,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "txn_precision_typology": 0.9174311926605505,
+     "txn_precision_laundering": 0.9174311926605505
+    },
+    {
+     "k": 7,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 3,
+     "attempt_recall": 0.3,
+     "attempt_recall_ci": [
+      0.10778928748621182,
+      0.6032267800204347
+     ],
+     "txn_recall": 0.6551724137931034,
+     "matches": 3,
+     "weighted_matches": 3.0,
+     "matches_per_day": 1.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "txn_precision_typology": 0.8539325842696629,
+     "txn_precision_laundering": 0.8539325842696629
+    },
+    {
+     "k": 7,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 19,
+     "attempt_recall": 0.4318181818181818,
+     "attempt_recall_ci": [
+      0.2968250416485458,
+      0.5777610925944561
+     ],
+     "txn_recall": 0.6964856230031949,
+     "matches": 20,
+     "weighted_matches": 20.0,
+     "matches_per_day": 1.1111111111111112,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.8388698745050667,
+      0.9999999999999998
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.8388698745050667,
+      0.9999999999999998
+     ],
+     "txn_precision_typology": 0.8861788617886179,
+     "txn_precision_laundering": 0.8861788617886179
+    },
+    {
+     "k": 8,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 8,
+     "attempt_recall": 0.32,
+     "attempt_recall_ci": [
+      0.17204987516891146,
+      0.515900862654233
+     ],
+     "txn_recall": 0.5277777777777778,
+     "matches": 8,
+     "weighted_matches": 8.0,
+     "matches_per_day": 1.3333333333333333,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.6755843804891231,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6755843804891231,
+      1.0
+     ],
+     "txn_precision_typology": 0.9004739336492891,
+     "txn_precision_laundering": 0.9004739336492891
+    },
+    {
+     "k": 8,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4444444444444444,
+     "attempt_recall_ci": [
+      0.188775429471914,
+      0.7333526542559703
+     ],
+     "txn_recall": 0.6666666666666666,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "txn_precision_typology": 0.9174311926605505,
+     "txn_precision_laundering": 0.9174311926605505
+    },
+    {
+     "k": 8,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 3,
+     "attempt_recall": 0.3,
+     "attempt_recall_ci": [
+      0.10778928748621182,
+      0.6032267800204347
+     ],
+     "txn_recall": 0.6551724137931034,
+     "matches": 3,
+     "weighted_matches": 3.0,
+     "matches_per_day": 1.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "txn_precision_typology": 0.8539325842696629,
+     "txn_precision_laundering": 0.8539325842696629
+    },
+    {
+     "k": 8,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 15,
+     "attempt_recall": 0.3409090909090909,
+     "attempt_recall_ci": [
+      0.21875632628639943,
+      0.4886113202806049
+     ],
+     "txn_recall": 0.5846645367412141,
+     "matches": 15,
+     "weighted_matches": 15.0,
+     "matches_per_day": 0.8333333333333334,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.7961107336956521,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.7961107336956521,
+      1.0
+     ],
+     "txn_precision_typology": 0.8948655256723717,
+     "txn_precision_laundering": 0.8948655256723717
+    },
+    {
+     "k": 9,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 7,
+     "attempt_recall": 0.28,
+     "attempt_recall_ci": [
+      0.14283673837381572,
+      0.47576971896558296
+     ],
+     "txn_recall": 0.48333333333333334,
+     "matches": 7,
+     "weighted_matches": 7.0,
+     "matches_per_day": 1.1666666666666667,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.6456611570247934,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6456611570247934,
+      1.0
+     ],
+     "txn_precision_typology": 0.9015544041450777,
+     "txn_precision_laundering": 0.9015544041450777
+    },
+    {
+     "k": 9,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4444444444444444,
+     "attempt_recall_ci": [
+      0.188775429471914,
+      0.7333526542559703
+     ],
+     "txn_recall": 0.6666666666666666,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "txn_precision_typology": 0.9174311926605505,
+     "txn_precision_laundering": 0.9174311926605505
+    },
+    {
+     "k": 9,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 2,
+     "attempt_recall": 0.2,
+     "attempt_recall_ci": [
+      0.05668094798069332,
+      0.5098431532792765
+     ],
+     "txn_recall": 0.5172413793103449,
+     "matches": 2,
+     "weighted_matches": 2.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "txn_precision_typology": 0.8450704225352113,
+     "txn_precision_laundering": 0.8450704225352113
+    },
+    {
+     "k": 9,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 13,
+     "attempt_recall": 0.29545454545454547,
+     "attempt_recall_ci": [
+      0.18155360887243294,
+      0.44220479385657274
+     ],
+     "txn_recall": 0.5335463258785943,
+     "matches": 13,
+     "weighted_matches": 13.0,
+     "matches_per_day": 0.7222222222222222,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.7718981569447084,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.7718981569447084,
+      1.0
+     ],
+     "txn_precision_typology": 0.8954423592493298,
+     "txn_precision_laundering": 0.8954423592493298
+    },
+    {
+     "k": 10,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 6,
+     "attempt_recall": 0.24,
+     "attempt_recall_ci": [
+      0.11496157730326727,
+      0.4343005995523857
+     ],
+     "txn_recall": 0.43333333333333335,
+     "matches": 6,
+     "weighted_matches": 6.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.6096569663469354,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6096569663469354,
+      1.0
+     ],
+     "txn_precision_typology": 0.896551724137931,
+     "txn_precision_laundering": 0.896551724137931
+    },
+    {
+     "k": 10,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4444444444444444,
+     "attempt_recall_ci": [
+      0.188775429471914,
+      0.7333526542559703
+     ],
+     "txn_recall": 0.6666666666666666,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "txn_precision_typology": 0.9174311926605505,
+     "txn_precision_laundering": 0.9174311926605505
+    },
+    {
+     "k": 10,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 2,
+     "attempt_recall": 0.2,
+     "attempt_recall_ci": [
+      0.05668094798069332,
+      0.5098431532792765
+     ],
+     "txn_recall": 0.5172413793103449,
+     "matches": 2,
+     "weighted_matches": 2.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "txn_precision_typology": 0.8450704225352113,
+     "txn_precision_laundering": 0.8450704225352113
+    },
+    {
+     "k": 10,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 12,
+     "attempt_recall": 0.2727272727272727,
+     "attempt_recall_ci": [
+      0.16346223395491324,
+      0.418491546855093
+     ],
+     "txn_recall": 0.5047923322683706,
+     "matches": 12,
+     "weighted_matches": 12.0,
+     "matches_per_day": 0.6666666666666666,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.7574992425007574,
+      0.9999999999999998
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.7574992425007574,
+      0.9999999999999998
+     ],
+     "txn_precision_typology": 0.8926553672316384,
+     "txn_precision_laundering": 0.8926553672316384
+    },
+    {
+     "k": 11,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 6,
+     "attempt_recall": 0.24,
+     "attempt_recall_ci": [
+      0.11496157730326727,
+      0.4343005995523857
+     ],
+     "txn_recall": 0.43333333333333335,
+     "matches": 6,
+     "weighted_matches": 6.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.6096569663469354,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6096569663469354,
+      1.0
+     ],
+     "txn_precision_typology": 0.896551724137931,
+     "txn_precision_laundering": 0.896551724137931
+    },
+    {
+     "k": 11,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 4,
+     "attempt_recall": 0.4444444444444444,
+     "attempt_recall_ci": [
+      0.188775429471914,
+      0.7333526542559703
+     ],
+     "txn_recall": 0.6666666666666666,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "txn_precision_typology": 0.9174311926605505,
+     "txn_precision_laundering": 0.9174311926605505
+    },
+    {
+     "k": 11,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 2,
+     "attempt_recall": 0.2,
+     "attempt_recall_ci": [
+      0.05668094798069332,
+      0.5098431532792765
+     ],
+     "txn_recall": 0.5172413793103449,
+     "matches": 2,
+     "weighted_matches": 2.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "txn_precision_typology": 0.8450704225352113,
+     "txn_precision_laundering": 0.8450704225352113
+    },
+    {
+     "k": 11,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 12,
+     "attempt_recall": 0.2727272727272727,
+     "attempt_recall_ci": [
+      0.16346223395491324,
+      0.418491546855093
+     ],
+     "txn_recall": 0.5047923322683706,
+     "matches": 12,
+     "weighted_matches": 12.0,
+     "matches_per_day": 0.6666666666666666,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.7574992425007574,
+      0.9999999999999998
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.7574992425007574,
+      0.9999999999999998
+     ],
+     "txn_precision_typology": 0.8926553672316384,
+     "txn_precision_laundering": 0.8926553672316384
+    },
+    {
+     "k": 12,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 6,
+     "attempt_recall": 0.24,
+     "attempt_recall_ci": [
+      0.11496157730326727,
+      0.4343005995523857
+     ],
+     "txn_recall": 0.43333333333333335,
+     "matches": 6,
+     "weighted_matches": 6.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.6096569663469354,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.6096569663469354,
+      1.0
+     ],
+     "txn_precision_typology": 0.896551724137931,
+     "txn_precision_laundering": 0.896551724137931
+    },
+    {
+     "k": 12,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 3,
+     "attempt_recall": 0.3333333333333333,
+     "attempt_recall_ci": [
+      0.12058159868274292,
+      0.6458026525009103
+     ],
+     "txn_recall": 0.52,
+     "matches": 3,
+     "weighted_matches": 3.0,
+     "matches_per_day": 1.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "txn_precision_typology": 0.9069767441860465,
+     "txn_precision_laundering": 0.9069767441860465
+    },
+    {
+     "k": 12,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 2,
+     "attempt_recall": 0.2,
+     "attempt_recall_ci": [
+      0.05668094798069332,
+      0.5098431532792765
+     ],
+     "txn_recall": 0.5172413793103449,
+     "matches": 2,
+     "weighted_matches": 2.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "txn_precision_typology": 0.8450704225352113,
+     "txn_precision_laundering": 0.8450704225352113
+    },
+    {
+     "k": 12,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 11,
+     "attempt_recall": 0.25,
+     "attempt_recall_ci": [
+      0.14574066080685744,
+      0.39440849808414946
+     ],
+     "txn_recall": 0.4696485623003195,
+     "matches": 11,
+     "weighted_matches": 11.0,
+     "matches_per_day": 0.6111111111111112,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.7411599827511859,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.7411599827511859,
+      1.0
+     ],
+     "txn_precision_typology": 0.8882175226586103,
+     "txn_precision_laundering": 0.8882175226586103
+    },
+    {
+     "k": 13,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 4,
+     "attempt_recall": 0.16,
+     "attempt_recall_ci": [
+      0.06403347608577989,
+      0.34654013980238163
+     ],
+     "txn_recall": 0.3,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 0.6666666666666666,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "txn_precision_typology": 0.8925619834710744,
+     "txn_precision_laundering": 0.8925619834710744
+    },
+    {
+     "k": 13,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 3,
+     "attempt_recall": 0.3333333333333333,
+     "attempt_recall_ci": [
+      0.12058159868274292,
+      0.6458026525009103
+     ],
+     "txn_recall": 0.52,
+     "matches": 3,
+     "weighted_matches": 3.0,
+     "matches_per_day": 1.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "txn_precision_typology": 0.9069767441860465,
+     "txn_precision_laundering": 0.9069767441860465
+    },
+    {
+     "k": 13,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 2,
+     "attempt_recall": 0.2,
+     "attempt_recall_ci": [
+      0.05668094798069332,
+      0.5098431532792765
+     ],
+     "txn_recall": 0.5172413793103449,
+     "matches": 2,
+     "weighted_matches": 2.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "txn_precision_typology": 0.8450704225352113,
+     "txn_precision_laundering": 0.8450704225352113
+    },
+    {
+     "k": 13,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 9,
+     "attempt_recall": 0.20454545454545456,
+     "attempt_recall_ci": [
+      0.11153127823467596,
+      0.34500863681833227
+     ],
+     "txn_recall": 0.3929712460063898,
+     "matches": 9,
+     "weighted_matches": 9.0,
+     "matches_per_day": 0.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.7008472464490406,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.7008472464490406,
+      1.0
+     ],
+     "txn_precision_typology": 0.8848920863309353,
+     "txn_precision_laundering": 0.8848920863309353
+    },
+    {
+     "k": 14,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 1,
+     "attempt_recall": 0.04,
+     "attempt_recall_ci": [
+      0.007096050386699169,
+      0.19544472405022525
+     ],
+     "txn_recall": 0.08333333333333333,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.16666666666666666,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.8333333333333334,
+     "txn_precision_laundering": 0.8333333333333334
+    },
+    {
+     "k": 14,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.2991527535509594
+     ],
+     "txn_recall": 0.0,
+     "matches": 0,
+     "weighted_matches": 0.0,
+     "matches_per_day": 0.0,
+     "match_precision_typology": NaN,
+     "match_precision_typology_ci": [
+      NaN,
+      NaN
+     ],
+     "match_precision_laundering": NaN,
+     "match_precision_laundering_ci": [
+      NaN,
+      NaN
+     ],
+     "txn_precision_typology": NaN,
+     "txn_precision_laundering": NaN
+    },
+    {
+     "k": 14,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 2,
+     "attempt_recall": 0.2,
+     "attempt_recall_ci": [
+      0.05668094798069332,
+      0.5098431532792765
+     ],
+     "txn_recall": 0.5172413793103449,
+     "matches": 2,
+     "weighted_matches": 2.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "txn_precision_typology": 0.8450704225352113,
+     "txn_precision_laundering": 0.8450704225352113
+    },
+    {
+     "k": 14,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 3,
+     "attempt_recall": 0.06818181818181818,
+     "attempt_recall_ci": [
+      0.02345897017284013,
+      0.18225321336617192
+     ],
+     "txn_recall": 0.14376996805111822,
+     "matches": 3,
+     "weighted_matches": 3.0,
+     "matches_per_day": 0.16666666666666666,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "txn_precision_typology": 0.8411214953271028,
+     "txn_precision_laundering": 0.8411214953271028
+    },
+    {
+     "k": 15,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 1,
+     "attempt_recall": 0.04,
+     "attempt_recall_ci": [
+      0.007096050386699169,
+      0.19544472405022525
+     ],
+     "txn_recall": 0.08333333333333333,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.16666666666666666,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.8333333333333334,
+     "txn_precision_laundering": 0.8333333333333334
+    },
+    {
+     "k": 15,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.2991527535509594
+     ],
+     "txn_recall": 0.0,
+     "matches": 0,
+     "weighted_matches": 0.0,
+     "matches_per_day": 0.0,
+     "match_precision_typology": NaN,
+     "match_precision_typology_ci": [
+      NaN,
+      NaN
+     ],
+     "match_precision_laundering": NaN,
+     "match_precision_laundering_ci": [
+      NaN,
+      NaN
+     ],
+     "txn_precision_typology": NaN,
+     "txn_precision_laundering": NaN
+    },
+    {
+     "k": 15,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 1,
+     "attempt_recall": 0.1,
+     "attempt_recall_ci": [
+      0.01787574951572113,
+      0.4041563854975721
+     ],
+     "txn_recall": 0.27586206896551724,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.8421052631578947,
+     "txn_precision_laundering": 0.8421052631578947
+    },
+    {
+     "k": 15,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 2,
+     "attempt_recall": 0.045454545454545456,
+     "attempt_recall_ci": [
+      0.012554846366981074,
+      0.15135271525303162
+     ],
+     "txn_recall": 0.09904153354632587,
+     "matches": 2,
+     "weighted_matches": 2.0,
+     "matches_per_day": 0.1111111111111111,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "txn_precision_typology": 0.8378378378378378,
+     "txn_precision_laundering": 0.8378378378378378
+    },
+    {
+     "k": 16,
+     "period": "train",
+     "attempts": 25,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.13319649395317873
+     ],
+     "txn_recall": 0.0,
+     "matches": 0,
+     "weighted_matches": 0.0,
+     "matches_per_day": 0.0,
+     "match_precision_typology": NaN,
+     "match_precision_typology_ci": [
+      NaN,
+      NaN
+     ],
+     "match_precision_laundering": NaN,
+     "match_precision_laundering_ci": [
+      NaN,
+      NaN
+     ],
+     "txn_precision_typology": NaN,
+     "txn_precision_laundering": NaN
+    },
+    {
+     "k": 16,
+     "period": "val",
+     "attempts": 9,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.2991527535509594
+     ],
+     "txn_recall": 0.0,
+     "matches": 0,
+     "weighted_matches": 0.0,
+     "matches_per_day": 0.0,
+     "match_precision_typology": NaN,
+     "match_precision_typology_ci": [
+      NaN,
+      NaN
+     ],
+     "match_precision_laundering": NaN,
+     "match_precision_laundering_ci": [
+      NaN,
+      NaN
+     ],
+     "txn_precision_typology": NaN,
+     "txn_precision_laundering": NaN
+    },
+    {
+     "k": 16,
+     "period": "test",
+     "attempts": 10,
+     "attempts_detected": 1,
+     "attempt_recall": 0.1,
+     "attempt_recall_ci": [
+      0.01787574951572113,
+      0.4041563854975721
+     ],
+     "txn_recall": 0.27586206896551724,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.8421052631578947,
+     "txn_precision_laundering": 0.8421052631578947
+    },
+    {
+     "k": 16,
+     "period": "all",
+     "attempts": 44,
+     "attempts_detected": 1,
+     "attempt_recall": 0.022727272727272728,
+     "attempt_recall_ci": [
+      0.00402314838563701,
+      0.11807979131537633
+     ],
+     "txn_recall": 0.051118210862619806,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.05555555555555555,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.8421052631578947,
+     "txn_precision_laundering": 0.8421052631578947
+    }
+   ],
+   "chosen_k": 6,
+   "by_length": {},
+   "runtime": {
+    "scan_seconds": 42.8,
+    "workers": 4,
+    "min_degree_floor": 2,
+    "start_accounts": 344245,
+    "skipped_by_degree_cap": 0,
+    "rows": 2366,
+    "truncated_rows": 94
+   },
+   "anchored_latency": {
+    "p50_ms": 5.095412499940721,
+    "p95_ms": 9.331261100146543,
+    "max_ms": 229.52337999981864
+   }
+  },
+  "gather_scatter": {
+   "sweep": [
+    {
+     "k": 2,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 31,
+     "attempt_recall": 1.0,
+     "attempt_recall_ci": [
+      0.889740999265246,
+      0.9999999999999998
+     ],
+     "txn_recall": 0.9254807692307693,
+     "matches": 51991,
+     "weighted_matches": 51991.0,
+     "matches_per_day": 8665.166666666666,
+     "match_precision_typology": 0.00032697966955819277,
+     "match_precision_typology_ci": [
+      0.000204167598057948,
+      0.000523627676156331
+     ],
+     "match_precision_laundering": 0.0007501298301629128,
+     "match_precision_laundering_ci": [
+      0.0005488110837928085,
+      0.0010252219833643767
+     ],
+     "txn_precision_typology": 0.00020133074713349212,
+     "txn_precision_laundering": 0.0009143362223477129
+    },
+    {
+     "k": 2,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 3,
+     "attempt_recall": 0.75,
+     "attempt_recall_ci": [
+      0.30063605244263664,
+      0.9544139373553638
+     ],
+     "txn_recall": 0.7073170731707317,
+     "matches": 270,
+     "weighted_matches": 270.0,
+     "matches_per_day": 135.0,
+     "match_precision_typology": 0.007407407407407408,
+     "match_precision_typology_ci": [
+      0.0020336916973582382,
+      0.026601840668797967
+     ],
+     "match_precision_laundering": 0.025925925925925925,
+     "match_precision_laundering_ci": [
+      0.01261393565316339,
+      0.052539057902235065
+     ],
+     "txn_precision_typology": 0.01079136690647482,
+     "txn_precision_laundering": 0.03552158273381295
+    },
+    {
+     "k": 2,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 13,
+     "attempt_recall": 0.8125,
+     "attempt_recall_ci": [
+      0.5699064013154177,
+      0.9340852122641323
+     ],
+     "txn_recall": 0.888030888030888,
+     "matches": 138,
+     "weighted_matches": 138.0,
+     "matches_per_day": 69.0,
+     "match_precision_typology": 0.07246376811594203,
+     "match_precision_typology_ci": [
+      0.03983385638734277,
+      0.12825223401208868
+     ],
+     "match_precision_laundering": 0.07246376811594203,
+     "match_precision_laundering_ci": [
+      0.03983385638734277,
+      0.12825223401208868
+     ],
+     "txn_precision_typology": 0.1475054229934924,
+     "txn_precision_laundering": 0.16268980477223427
+    },
+    {
+     "k": 2,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 47,
+     "attempt_recall": 0.9215686274509803,
+     "attempt_recall_ci": [
+      0.8149980177513917,
+      0.9690783038730685
+     ],
+     "txn_recall": 0.8994413407821229,
+     "matches": 52399,
+     "weighted_matches": 52399.0,
+     "matches_per_day": 2911.0555555555557,
+     "match_precision_typology": 0.0005534456764442069,
+     "match_precision_typology_ci": [
+      0.00038538748878916355,
+      0.0007947317206240908
+     ],
+     "match_precision_laundering": 0.0010687226855474342,
+     "match_precision_laundering_ci": [
+      0.0008231622112756121,
+      0.0013874354674579016
+     ],
+     "txn_precision_typology": 0.00031539839616977054,
+     "txn_precision_laundering": 0.001075978690038798
+    },
+    {
+     "k": 3,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 27,
+     "attempt_recall": 0.8709677419354839,
+     "attempt_recall_ci": [
+      0.7114724304561464,
+      0.9486579883535523
+     ],
+     "txn_recall": 0.8942307692307693,
+     "matches": 9802,
+     "weighted_matches": 9802.0,
+     "matches_per_day": 1633.6666666666667,
+     "match_precision_typology": 0.0017343399306264029,
+     "match_precision_typology_ci": [
+      0.0010831499799748565,
+      0.0027759374439949537
+     ],
+     "match_precision_laundering": 0.0021424199143032035,
+     "match_precision_laundering_ci": [
+      0.0014017436565039389,
+      0.0032731839907058635
+     ],
+     "txn_precision_typology": 0.0007213151420263923,
+     "txn_precision_laundering": 0.0018433609185118914
+    },
+    {
+     "k": 3,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 3,
+     "attempt_recall": 0.75,
+     "attempt_recall_ci": [
+      0.30063605244263664,
+      0.9544139373553638
+     ],
+     "txn_recall": 0.7073170731707317,
+     "matches": 58,
+     "weighted_matches": 58.0,
+     "matches_per_day": 29.0,
+     "match_precision_typology": 0.034482758620689655,
+     "match_precision_typology_ci": [
+      0.009507728866485682,
+      0.11729364755327057
+     ],
+     "match_precision_laundering": 0.05172413793103448,
+     "match_precision_laundering_ci": [
+      0.017745812831795677,
+      0.14139625335019185
+     ],
+     "txn_precision_typology": 0.0375,
+     "txn_precision_laundering": 0.07109375
+    },
+    {
+     "k": 3,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 8,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2799923761135083,
+      0.7200076238864918
+     ],
+     "txn_recall": 0.7027027027027027,
+     "matches": 19,
+     "weighted_matches": 19.0,
+     "matches_per_day": 9.5,
+     "match_precision_typology": 0.3157894736842105,
+     "match_precision_typology_ci": [
+      0.15364171004428598,
+      0.5398998982493537
+     ],
+     "match_precision_laundering": 0.3157894736842105,
+     "match_precision_laundering_ci": [
+      0.15364171004428598,
+      0.5398998982493537
+     ],
+     "txn_precision_typology": 0.4173441734417344,
+     "txn_precision_laundering": 0.43089430894308944
+    },
+    {
+     "k": 3,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 38,
+     "attempt_recall": 0.7450980392156863,
+     "attempt_recall_ci": [
+      0.6113145589385129,
+      0.8445437675873361
+     ],
+     "txn_recall": 0.8142458100558659,
+     "matches": 9879,
+     "weighted_matches": 9879.0,
+     "matches_per_day": 548.8333333333334,
+     "match_precision_typology": 0.002530620508148598,
+     "match_precision_typology_ci": [
+      0.0017147407747224366,
+      0.003733246978111729
+     ],
+     "match_precision_laundering": 0.0030367446097783178,
+     "match_precision_laundering_ci": [
+      0.002128032840796869,
+      0.004331809640134932
+     ],
+     "txn_precision_typology": 0.0010834578473569575,
+     "txn_precision_laundering": 0.0022765623722337445
+    },
+    {
+     "k": 4,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 21,
+     "attempt_recall": 0.6774193548387096,
+     "attempt_recall_ci": [
+      0.501406855599508,
+      0.8143076925268695
+     ],
+     "txn_recall": 0.8413461538461539,
+     "matches": 1586,
+     "weighted_matches": 1586.0,
+     "matches_per_day": 264.3333333333333,
+     "match_precision_typology": 0.009457755359394703,
+     "match_precision_typology_ci": [
+      0.005739808312467517,
+      0.015546337426831295
+     ],
+     "match_precision_laundering": 0.011349306431273645,
+     "match_precision_laundering_ci": [
+      0.007190884783884905,
+      0.017869221833025868
+     ],
+     "txn_precision_typology": 0.0032783600914298204,
+     "txn_precision_laundering": 0.005090564697525749
+    },
+    {
+     "k": 4,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 3,
+     "attempt_recall": 0.75,
+     "attempt_recall_ci": [
+      0.30063605244263664,
+      0.9544139373553638
+     ],
+     "txn_recall": 0.6829268292682927,
+     "matches": 13,
+     "weighted_matches": 13.0,
+     "matches_per_day": 6.5,
+     "match_precision_typology": 0.15384615384615385,
+     "match_precision_typology_ci": [
+      0.04325726318273798,
+      0.4223517050863101
+     ],
+     "match_precision_laundering": 0.23076923076923078,
+     "match_precision_laundering_ci": [
+      0.08179379092465712,
+      0.5025687399512693
+     ],
+     "txn_precision_typology": 0.14285714285714285,
+     "txn_precision_laundering": 0.19254658385093168
+    },
+    {
+     "k": 4,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 8,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2799923761135083,
+      0.7200076238864918
+     ],
+     "txn_recall": 0.694980694980695,
+     "matches": 9,
+     "weighted_matches": 9.0,
+     "matches_per_day": 4.5,
+     "match_precision_typology": 0.6666666666666666,
+     "match_precision_typology_ci": [
+      0.35419734749908977,
+      0.8794184013172571
+     ],
+     "match_precision_laundering": 0.6666666666666666,
+     "match_precision_laundering_ci": [
+      0.35419734749908977,
+      0.8794184013172571
+     ],
+     "txn_precision_typology": 0.6311475409836066,
+     "txn_precision_laundering": 0.6475409836065574
+    },
+    {
+     "k": 4,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 32,
+     "attempt_recall": 0.6274509803921569,
+     "attempt_recall_ci": [
+      0.4902496270033425,
+      0.7467967027900989
+     ],
+     "txn_recall": 0.7793296089385475,
+     "matches": 1608,
+     "weighted_matches": 1608.0,
+     "matches_per_day": 89.33333333333333,
+     "match_precision_typology": 0.014303482587064677,
+     "match_precision_typology_ci": [
+      0.00954983223003053,
+      0.021372312973319478
+     ],
+     "match_precision_laundering": 0.016791044776119403,
+     "match_precision_laundering_ci": [
+      0.0115651298562076,
+      0.024320282209097085
+     ],
+     "txn_precision_typology": 0.005055584246147156,
+     "txn_precision_laundering": 0.007021644786315494
+    },
+    {
+     "k": 5,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 16,
+     "attempt_recall": 0.5161290322580645,
+     "attempt_recall_ci": [
+      0.3484011828697317,
+      0.6803001396872116
+     ],
+     "txn_recall": 0.7788461538461539,
+     "matches": 325,
+     "weighted_matches": 325.0,
+     "matches_per_day": 54.166666666666664,
+     "match_precision_typology": 0.043076923076923075,
+     "match_precision_typology_ci": [
+      0.02583052919996028,
+      0.07099906900172707
+     ],
+     "match_precision_laundering": 0.046153846153846156,
+     "match_precision_laundering_ci": [
+      0.028166194172197002,
+      0.07474535959715577
+     ],
+     "txn_precision_typology": 0.011712722682003086,
+     "txn_precision_laundering": 0.013816804600925795
+    },
+    {
+     "k": 5,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 2,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.15003570882017145,
+      0.8499642911798285
+     ],
+     "txn_recall": 0.5365853658536586,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 0.5,
+     "match_precision_typology_ci": [
+      0.15003570882017145,
+      0.8499642911798285
+     ],
+     "match_precision_laundering": 0.75,
+     "match_precision_laundering_ci": [
+      0.30063605244263664,
+      0.9544139373553638
+     ],
+     "txn_precision_typology": 0.4166666666666667,
+     "txn_precision_laundering": 0.5208333333333334
+    },
+    {
+     "k": 5,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 8,
+     "attempt_recall": 0.5,
+     "attempt_recall_ci": [
+      0.2799923761135083,
+      0.7200076238864918
+     ],
+     "txn_recall": 0.694980694980695,
+     "matches": 8,
+     "weighted_matches": 8.0,
+     "matches_per_day": 4.0,
+     "match_precision_typology": 0.75,
+     "match_precision_typology_ci": [
+      0.40926987910258916,
+      0.9285223111419724
+     ],
+     "match_precision_laundering": 0.75,
+     "match_precision_laundering_ci": [
+      0.40926987910258916,
+      0.9285223111419724
+     ],
+     "txn_precision_typology": 0.6637931034482759,
+     "txn_precision_laundering": 0.6810344827586207
+    },
+    {
+     "k": 5,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 26,
+     "attempt_recall": 0.5098039215686274,
+     "attempt_recall_ci": [
+      0.3768069544840959,
+      0.641427378576938
+     ],
+     "txn_recall": 0.7346368715083799,
+     "matches": 337,
+     "weighted_matches": 337.0,
+     "matches_per_day": 18.72222222222222,
+     "match_precision_typology": 0.06528189910979229,
+     "match_precision_typology_ci": [
+      0.0435027325445279,
+      0.09686041561579058
+     ],
+     "match_precision_laundering": 0.0712166172106825,
+     "match_precision_laundering_ci": [
+      0.0483209154196671,
+      0.10377788942105658
+     ],
+     "txn_precision_typology": 0.01823729283683517,
+     "txn_precision_laundering": 0.02080299563137092
+    },
+    {
+     "k": 6,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 14,
+     "attempt_recall": 0.45161290322580644,
+     "attempt_recall_ci": [
+      0.29161482836586106,
+      0.6222812039633085
+     ],
+     "txn_recall": 0.71875,
+     "matches": 97,
+     "weighted_matches": 97.0,
+     "matches_per_day": 16.166666666666668,
+     "match_precision_typology": 0.13402061855670103,
+     "match_precision_typology_ci": [
+      0.08002380825349935,
+      0.21590168281367925
+     ],
+     "match_precision_laundering": 0.14432989690721648,
+     "match_precision_laundering_ci": [
+      0.08796276624676438,
+      0.2277958095790852
+     ],
+     "txn_precision_typology": 0.02655181600213125,
+     "txn_precision_laundering": 0.02957108604919634
+    },
+    {
+     "k": 6,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 1,
+     "attempt_recall": 0.25,
+     "attempt_recall_ci": [
+      0.045586062644636216,
+      0.6993639475573634
+     ],
+     "txn_recall": 0.2926829268292683,
+     "matches": 3,
+     "weighted_matches": 3.0,
+     "matches_per_day": 1.5,
+     "match_precision_typology": 0.6666666666666666,
+     "match_precision_typology_ci": [
+      0.20765495512648788,
+      0.9385096847238393
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "txn_precision_typology": 0.582089552238806,
+     "txn_precision_laundering": 0.6567164179104478
+    },
+    {
+     "k": 6,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 7,
+     "attempt_recall": 0.4375,
+     "attempt_recall_ci": [
+      0.2309836333518552,
+      0.6682180439322348
+     ],
+     "txn_recall": 0.6525096525096525,
+     "matches": 7,
+     "weighted_matches": 7.0,
+     "matches_per_day": 3.5,
+     "match_precision_typology": 0.7142857142857143,
+     "match_precision_typology_ci": [
+      0.35892909014821267,
+      0.9177828342909845
+     ],
+     "match_precision_laundering": 0.7142857142857143,
+     "match_precision_laundering_ci": [
+      0.35892909014821267,
+      0.9177828342909845
+     ],
+     "txn_precision_typology": 0.6559633027522935,
+     "txn_precision_laundering": 0.6743119266055045
+    },
+    {
+     "k": 6,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 22,
+     "attempt_recall": 0.43137254901960786,
+     "attempt_recall_ci": [
+      0.30501028092334304,
+      0.5673493876494193
+     ],
+     "txn_recall": 0.6703910614525139,
+     "matches": 107,
+     "weighted_matches": 107.0,
+     "matches_per_day": 5.944444444444445,
+     "match_precision_typology": 0.18691588785046728,
+     "match_precision_typology_ci": [
+      0.12438379319362988,
+      0.27115001360814844
+     ],
+     "match_precision_laundering": 0.205607476635514,
+     "match_precision_laundering_ci": [
+      0.13988321742546095,
+      0.2917381232985993
+     ],
+     "txn_precision_typology": 0.04157644001732352,
+     "txn_precision_laundering": 0.04530099610220875
+    },
+    {
+     "k": 7,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 14,
+     "attempt_recall": 0.45161290322580644,
+     "attempt_recall_ci": [
+      0.29161482836586106,
+      0.6222812039633085
+     ],
+     "txn_recall": 0.71875,
+     "matches": 50,
+     "weighted_matches": 50.0,
+     "matches_per_day": 8.333333333333334,
+     "match_precision_typology": 0.26,
+     "match_precision_typology_ci": [
+      0.15871379651367384,
+      0.39553421988999915
+     ],
+     "match_precision_laundering": 0.26,
+     "match_precision_laundering_ci": [
+      0.15871379651367384,
+      0.39553421988999915
+     ],
+     "txn_precision_typology": 0.041568191297094395,
+     "txn_precision_laundering": 0.04337550396218546
+    },
+    {
+     "k": 7,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "txn_recall": 0.0,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.625,
+     "txn_precision_laundering": 0.625
+    },
+    {
+     "k": 7,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 7,
+     "attempt_recall": 0.4375,
+     "attempt_recall_ci": [
+      0.2309836333518552,
+      0.6682180439322348
+     ],
+     "txn_recall": 0.6293436293436293,
+     "matches": 6,
+     "weighted_matches": 6.0,
+     "matches_per_day": 3.0,
+     "match_precision_typology": 0.8333333333333334,
+     "match_precision_typology_ci": [
+      0.4364905634363539,
+      0.9699474141282696
+     ],
+     "match_precision_laundering": 0.8333333333333334,
+     "match_precision_laundering_ci": [
+      0.4364905634363539,
+      0.9699474141282696
+     ],
+     "txn_precision_typology": 0.7900552486187845,
+     "txn_precision_laundering": 0.7900552486187845
+    },
+    {
+     "k": 7,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 21,
+     "attempt_recall": 0.4117647058823529,
+     "attempt_recall_ci": [
+      0.28754192992486893,
+      0.5483490725258254
+     ],
+     "txn_recall": 0.6452513966480447,
+     "matches": 57,
+     "weighted_matches": 57.0,
+     "matches_per_day": 3.1666666666666665,
+     "match_precision_typology": 0.3333333333333333,
+     "match_precision_typology_ci": [
+      0.22493635982226268,
+      0.46277730977222514
+     ],
+     "match_precision_laundering": 0.3333333333333333,
+     "match_precision_laundering_ci": [
+      0.22493635982226268,
+      0.46277730977222514
+     ],
+     "txn_precision_typology": 0.062381852551984876,
+     "txn_precision_laundering": 0.06413718606535242
+    },
+    {
+     "k": 8,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 13,
+     "attempt_recall": 0.41935483870967744,
+     "attempt_recall_ci": [
+      0.26415303073549257,
+      0.5923403564797902
+     ],
+     "txn_recall": 0.6923076923076923,
+     "matches": 35,
+     "weighted_matches": 35.0,
+     "matches_per_day": 5.833333333333333,
+     "match_precision_typology": 0.34285714285714286,
+     "match_precision_typology_ci": [
+      0.20831495282688925,
+      0.5084835312726328
+     ],
+     "match_precision_laundering": 0.34285714285714286,
+     "match_precision_laundering_ci": [
+      0.20831495282688925,
+      0.5084835312726328
+     ],
+     "txn_precision_typology": 0.05008695652173913,
+     "txn_precision_laundering": 0.051130434782608696
+    },
+    {
+     "k": 8,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "txn_recall": 0.0,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.625,
+     "txn_precision_laundering": 0.625
+    },
+    {
+     "k": 8,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 7,
+     "attempt_recall": 0.4375,
+     "attempt_recall_ci": [
+      0.2309836333518552,
+      0.6682180439322348
+     ],
+     "txn_recall": 0.6293436293436293,
+     "matches": 6,
+     "weighted_matches": 6.0,
+     "matches_per_day": 3.0,
+     "match_precision_typology": 0.8333333333333334,
+     "match_precision_typology_ci": [
+      0.4364905634363539,
+      0.9699474141282696
+     ],
+     "match_precision_laundering": 0.8333333333333334,
+     "match_precision_laundering_ci": [
+      0.4364905634363539,
+      0.9699474141282696
+     ],
+     "txn_precision_typology": 0.7900552486187845,
+     "txn_precision_laundering": 0.7900552486187845
+    },
+    {
+     "k": 8,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 20,
+     "attempt_recall": 0.39215686274509803,
+     "attempt_recall_ci": [
+      0.27027144858027696,
+      0.5291508877483494
+     ],
+     "txn_recall": 0.6298882681564246,
+     "matches": 42,
+     "weighted_matches": 42.0,
+     "matches_per_day": 2.3333333333333335,
+     "match_precision_typology": 0.42857142857142855,
+     "match_precision_typology_ci": [
+      0.2911742951914822,
+      0.5779402208812553
+     ],
+     "match_precision_laundering": 0.42857142857142855,
+     "match_precision_laundering_ci": [
+      0.2911742951914822,
+      0.5779402208812553
+     ],
+     "txn_precision_typology": 0.07563307060204595,
+     "txn_precision_laundering": 0.0766392755324501
+    },
+    {
+     "k": 9,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 11,
+     "attempt_recall": 0.3548387096774194,
+     "attempt_recall_ci": [
+      0.21116447741565816,
+      0.5305236195718509
+     ],
+     "txn_recall": 0.5961538461538461,
+     "matches": 28,
+     "weighted_matches": 28.0,
+     "matches_per_day": 4.666666666666667,
+     "match_precision_typology": 0.35714285714285715,
+     "match_precision_typology_ci": [
+      0.20705611972458876,
+      0.5417002241777278
+     ],
+     "match_precision_laundering": 0.35714285714285715,
+     "match_precision_laundering_ci": [
+      0.20705611972458876,
+      0.5417002241777278
+     ],
+     "txn_precision_typology": 0.04807133165342121,
+     "txn_precision_laundering": 0.048652839697615816
+    },
+    {
+     "k": 9,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "txn_recall": 0.0,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.625,
+     "txn_precision_laundering": 0.625
+    },
+    {
+     "k": 9,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 7,
+     "attempt_recall": 0.4375,
+     "attempt_recall_ci": [
+      0.2309836333518552,
+      0.6682180439322348
+     ],
+     "txn_recall": 0.6293436293436293,
+     "matches": 6,
+     "weighted_matches": 6.0,
+     "matches_per_day": 3.0,
+     "match_precision_typology": 0.8333333333333334,
+     "match_precision_typology_ci": [
+      0.4364905634363539,
+      0.9699474141282696
+     ],
+     "match_precision_laundering": 0.8333333333333334,
+     "match_precision_laundering_ci": [
+      0.4364905634363539,
+      0.9699474141282696
+     ],
+     "txn_precision_typology": 0.7900552486187845,
+     "txn_precision_laundering": 0.7900552486187845
+    },
+    {
+     "k": 9,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 18,
+     "attempt_recall": 0.35294117647058826,
+     "attempt_recall_ci": [
+      0.23634305381259785,
+      0.4901419502718927
+     ],
+     "txn_recall": 0.5740223463687151,
+     "matches": 35,
+     "weighted_matches": 35.0,
+     "matches_per_day": 1.9444444444444444,
+     "match_precision_typology": 0.45714285714285713,
+     "match_precision_typology_ci": [
+      0.30465773633760845,
+      0.6181054865986247
+     ],
+     "match_precision_laundering": 0.45714285714285713,
+     "match_precision_laundering_ci": [
+      0.30465773633760845,
+      0.6181054865986247
+     ],
+     "txn_precision_typology": 0.0765078183172003,
+     "txn_precision_laundering": 0.077066269545793
+    },
+    {
+     "k": 10,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 7,
+     "attempt_recall": 0.22580645161290322,
+     "attempt_recall_ci": [
+      0.113949915944988,
+      0.3981276005869738
+     ],
+     "txn_recall": 0.41586538461538464,
+     "matches": 22,
+     "weighted_matches": 22.0,
+     "matches_per_day": 3.6666666666666665,
+     "match_precision_typology": 0.3181818181818182,
+     "match_precision_typology_ci": [
+      0.16360387354692477,
+      0.5268177721716065
+     ],
+     "match_precision_laundering": 0.3181818181818182,
+     "match_precision_laundering_ci": [
+      0.16360387354692477,
+      0.5268177721716065
+     ],
+     "txn_precision_typology": 0.03600416233090531,
+     "txn_precision_laundering": 0.03662851196670135
+    },
+    {
+     "k": 10,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "txn_recall": 0.0,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.625,
+     "txn_precision_laundering": 0.625
+    },
+    {
+     "k": 10,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 6,
+     "attempt_recall": 0.375,
+     "attempt_recall_ci": [
+      0.18480982554752803,
+      0.6135935290206519
+     ],
+     "txn_recall": 0.5637065637065637,
+     "matches": 5,
+     "weighted_matches": 5.0,
+     "matches_per_day": 2.5,
+     "match_precision_typology": 0.8,
+     "match_precision_typology_ci": [
+      0.37552826411853885,
+      0.9637768390302125
+     ],
+     "match_precision_laundering": 0.8,
+     "match_precision_laundering_ci": [
+      0.37552826411853885,
+      0.9637768390302125
+     ],
+     "txn_precision_typology": 0.7777777777777778,
+     "txn_precision_laundering": 0.7777777777777778
+    },
+    {
+     "k": 10,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 13,
+     "attempt_recall": 0.2549019607843137,
+     "attempt_recall_ci": [
+      0.1554562324126639,
+      0.38868544106148706
+     ],
+     "txn_recall": 0.44553072625698326,
+     "matches": 28,
+     "weighted_matches": 28.0,
+     "matches_per_day": 1.5555555555555556,
+     "match_precision_typology": 0.42857142857142855,
+     "match_precision_typology_ci": [
+      0.2650829618073122,
+      0.6092952101438459
+     ],
+     "match_precision_laundering": 0.42857142857142855,
+     "match_precision_laundering_ci": [
+      0.2650829618073122,
+      0.6092952101438459
+     ],
+     "txn_precision_typology": 0.0638127625525105,
+     "txn_precision_laundering": 0.0644128825765153
+    },
+    {
+     "k": 11,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 5,
+     "attempt_recall": 0.16129032258064516,
+     "attempt_recall_ci": [
+      0.07092519905439935,
+      0.32634702724978865
+     ],
+     "txn_recall": 0.3125,
+     "matches": 19,
+     "weighted_matches": 19.0,
+     "matches_per_day": 3.1666666666666665,
+     "match_precision_typology": 0.2631578947368421,
+     "match_precision_typology_ci": [
+      0.11806238339540162,
+      0.48791968441070643
+     ],
+     "match_precision_laundering": 0.2631578947368421,
+     "match_precision_laundering_ci": [
+      0.11806238339540162,
+      0.48791968441070643
+     ],
+     "txn_precision_typology": 0.028077753779697623,
+     "txn_precision_laundering": 0.02872570194384449
+    },
+    {
+     "k": 11,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "txn_recall": 0.0,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.625,
+     "txn_precision_laundering": 0.625
+    },
+    {
+     "k": 11,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 5,
+     "attempt_recall": 0.3125,
+     "attempt_recall_ci": [
+      0.14164435051961052,
+      0.5559606813326594
+     ],
+     "txn_recall": 0.47876447876447875,
+     "matches": 4,
+     "weighted_matches": 4.0,
+     "matches_per_day": 2.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.5100999795960008,
+      1.0
+     ],
+     "txn_precision_typology": 0.9203539823008849,
+     "txn_precision_laundering": 0.9203539823008849
+    },
+    {
+     "k": 11,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 10,
+     "attempt_recall": 0.19607843137254902,
+     "attempt_recall_ci": [
+      0.11015224836299274,
+      0.3245834267449545
+     ],
+     "txn_recall": 0.3547486033519553,
+     "matches": 24,
+     "weighted_matches": 24.0,
+     "matches_per_day": 1.3333333333333333,
+     "match_precision_typology": 0.4166666666666667,
+     "match_precision_typology_ci": [
+      0.24467347246538232,
+      0.6116566235061137
+     ],
+     "match_precision_laundering": 0.4166666666666667,
+     "match_precision_laundering_ci": [
+      0.24467347246538232,
+      0.6116566235061137
+     ],
+     "txn_precision_typology": 0.05319371727748691,
+     "txn_precision_laundering": 0.05382198952879581
+    },
+    {
+     "k": 12,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 3,
+     "attempt_recall": 0.0967741935483871,
+     "attempt_recall_ci": [
+      0.033464036094643976,
+      0.2490028999817704
+     ],
+     "txn_recall": 0.19230769230769232,
+     "matches": 17,
+     "weighted_matches": 17.0,
+     "matches_per_day": 2.8333333333333335,
+     "match_precision_typology": 0.17647058823529413,
+     "match_precision_typology_ci": [
+      0.06191013712548989,
+      0.41029929017375777
+     ],
+     "match_precision_laundering": 0.17647058823529413,
+     "match_precision_laundering_ci": [
+      0.06191013712548989,
+      0.41029929017375777
+     ],
+     "txn_precision_typology": 0.017497812773403325,
+     "txn_precision_laundering": 0.01815398075240595
+    },
+    {
+     "k": 12,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "txn_recall": 0.0,
+     "matches": 1,
+     "weighted_matches": 1.0,
+     "matches_per_day": 0.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.20654329147389294,
+      1.0
+     ],
+     "txn_precision_typology": 0.625,
+     "txn_precision_laundering": 0.625
+    },
+    {
+     "k": 12,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 4,
+     "attempt_recall": 0.25,
+     "attempt_recall_ci": [
+      0.10181901984237347,
+      0.4949876892939865
+     ],
+     "txn_recall": 0.38223938223938225,
+     "matches": 3,
+     "weighted_matches": 3.0,
+     "matches_per_day": 1.5,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.4384939195509822,
+      1.0
+     ],
+     "txn_precision_typology": 0.9404761904761905,
+     "txn_precision_laundering": 0.9404761904761905
+    },
+    {
+     "k": 12,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 7,
+     "attempt_recall": 0.13725490196078433,
+     "attempt_recall_ci": [
+      0.06811015331542725,
+      0.25721952342631627
+     ],
+     "txn_recall": 0.25,
+     "matches": 21,
+     "weighted_matches": 21.0,
+     "matches_per_day": 1.1666666666666667,
+     "match_precision_typology": 0.3333333333333333,
+     "match_precision_typology_ci": [
+      0.17194536432683688,
+      0.546269243427897
+     ],
+     "match_precision_laundering": 0.3333333333333333,
+     "match_precision_laundering_ci": [
+      0.17194536432683688,
+      0.546269243427897
+     ],
+     "txn_precision_typology": 0.03818259385665529,
+     "txn_precision_laundering": 0.038822525597269626
+    },
+    {
+     "k": 13,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 2,
+     "attempt_recall": 0.06451612903225806,
+     "attempt_recall_ci": [
+      0.017874407775063144,
+      0.20718988318746434
+     ],
+     "txn_recall": 0.12740384615384615,
+     "matches": 16,
+     "weighted_matches": 16.0,
+     "matches_per_day": 2.6666666666666665,
+     "match_precision_typology": 0.125,
+     "match_precision_typology_ci": [
+      0.034976749337057134,
+      0.3602333143674828
+     ],
+     "match_precision_laundering": 0.125,
+     "match_precision_laundering_ci": [
+      0.034976749337057134,
+      0.3602333143674828
+     ],
+     "txn_precision_typology": 0.011663732394366197,
+     "txn_precision_laundering": 0.01232394366197183
+    },
+    {
+     "k": 13,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "txn_recall": 0.0,
+     "matches": 0,
+     "weighted_matches": 0.0,
+     "matches_per_day": 0.0,
+     "match_precision_typology": NaN,
+     "match_precision_typology_ci": [
+      NaN,
+      NaN
+     ],
+     "match_precision_laundering": NaN,
+     "match_precision_laundering_ci": [
+      NaN,
+      NaN
+     ],
+     "txn_precision_typology": NaN,
+     "txn_precision_laundering": NaN
+    },
+    {
+     "k": 13,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 2,
+     "attempt_recall": 0.125,
+     "attempt_recall_ci": [
+      0.034976749337057134,
+      0.3602333143674828
+     ],
+     "txn_recall": 0.20463320463320464,
+     "matches": 2,
+     "weighted_matches": 2.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 1.0,
+     "match_precision_typology_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "match_precision_laundering": 1.0,
+     "match_precision_laundering_ci": [
+      0.3423719528896193,
+      1.0
+     ],
+     "txn_precision_typology": 0.9464285714285714,
+     "txn_precision_laundering": 0.9464285714285714
+    },
+    {
+     "k": 13,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 4,
+     "attempt_recall": 0.0784313725490196,
+     "attempt_recall_ci": [
+      0.030921696126931502,
+      0.18500198224860823
+     ],
+     "txn_recall": 0.14804469273743018,
+     "matches": 18,
+     "weighted_matches": 18.0,
+     "matches_per_day": 1.0,
+     "match_precision_typology": 0.2222222222222222,
+     "match_precision_typology_ci": [
+      0.09000781913382,
+      0.4521502645230549
+     ],
+     "match_precision_laundering": 0.2222222222222222,
+     "match_precision_laundering_ci": [
+      0.09000781913382,
+      0.4521502645230549
+     ],
+     "txn_precision_typology": 0.023043478260869565,
+     "txn_precision_laundering": 0.023695652173913045
+    },
+    {
+     "k": 14,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 1,
+     "attempt_recall": 0.03225806451612903,
+     "attempt_recall_ci": [
+      0.00571707408694444,
+      0.16194457176169624
+     ],
+     "txn_recall": 0.0673076923076923,
+     "matches": 15,
+     "weighted_matches": 15.0,
+     "matches_per_day": 2.5,
+     "match_precision_typology": 0.06666666666666667,
+     "match_precision_typology_ci": [
+      0.011866588606194859,
+      0.29817077552423993
+     ],
+     "match_precision_laundering": 0.06666666666666667,
+     "match_precision_laundering_ci": [
+      0.011866588606194859,
+      0.29817077552423993
+     ],
+     "txn_precision_typology": 0.006207049434715141,
+     "txn_precision_laundering": 0.006872090445577478
+    },
+    {
+     "k": 14,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "txn_recall": 0.0,
+     "matches": 0,
+     "weighted_matches": 0.0,
+     "matches_per_day": 0.0,
+     "match_precision_typology": NaN,
+     "match_precision_typology_ci": [
+      NaN,
+      NaN
+     ],
+     "match_precision_laundering": NaN,
+     "match_precision_laundering_ci": [
+      NaN,
+      NaN
+     ],
+     "txn_precision_typology": NaN,
+     "txn_precision_laundering": NaN
+    },
+    {
+     "k": 14,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.19361341827271994
+     ],
+     "txn_recall": 0.0,
+     "matches": 0,
+     "weighted_matches": 0.0,
+     "matches_per_day": 0.0,
+     "match_precision_typology": NaN,
+     "match_precision_typology_ci": [
+      NaN,
+      NaN
+     ],
+     "match_precision_laundering": NaN,
+     "match_precision_laundering_ci": [
+      NaN,
+      NaN
+     ],
+     "txn_precision_typology": NaN,
+     "txn_precision_laundering": NaN
+    },
+    {
+     "k": 14,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 1,
+     "attempt_recall": 0.0196078431372549,
+     "attempt_recall_ci": [
+      0.003469603253442239,
+      0.10304807675589372
+     ],
+     "txn_recall": 0.03910614525139665,
+     "matches": 15,
+     "weighted_matches": 15.0,
+     "matches_per_day": 0.8333333333333334,
+     "match_precision_typology": 0.06666666666666667,
+     "match_precision_typology_ci": [
+      0.011866588606194859,
+      0.29817077552423993
+     ],
+     "match_precision_laundering": 0.06666666666666667,
+     "match_precision_laundering_ci": [
+      0.011866588606194859,
+      0.29817077552423993
+     ],
+     "txn_precision_typology": 0.006207049434715141,
+     "txn_precision_laundering": 0.006872090445577478
+    },
+    {
+     "k": 15,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 1,
+     "attempt_recall": 0.03225806451612903,
+     "attempt_recall_ci": [
+      0.00571707408694444,
+      0.16194457176169624
+     ],
+     "txn_recall": 0.0673076923076923,
+     "matches": 14,
+     "weighted_matches": 14.0,
+     "matches_per_day": 2.3333333333333335,
+     "match_precision_typology": 0.07142857142857142,
+     "match_precision_typology_ci": [
+      0.012721886112291648,
+      0.3146926955395781
+     ],
+     "match_precision_laundering": 0.07142857142857142,
+     "match_precision_laundering_ci": [
+      0.012721886112291648,
+      0.3146926955395781
+     ],
+     "txn_precision_typology": 0.006498027384543977,
+     "txn_precision_laundering": 0.007194244604316547
+    },
+    {
+     "k": 15,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "txn_recall": 0.0,
+     "matches": 0,
+     "weighted_matches": 0.0,
+     "matches_per_day": 0.0,
+     "match_precision_typology": NaN,
+     "match_precision_typology_ci": [
+      NaN,
+      NaN
+     ],
+     "match_precision_laundering": NaN,
+     "match_precision_laundering_ci": [
+      NaN,
+      NaN
+     ],
+     "txn_precision_typology": NaN,
+     "txn_precision_laundering": NaN
+    },
+    {
+     "k": 15,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.19361341827271994
+     ],
+     "txn_recall": 0.0,
+     "matches": 0,
+     "weighted_matches": 0.0,
+     "matches_per_day": 0.0,
+     "match_precision_typology": NaN,
+     "match_precision_typology_ci": [
+      NaN,
+      NaN
+     ],
+     "match_precision_laundering": NaN,
+     "match_precision_laundering_ci": [
+      NaN,
+      NaN
+     ],
+     "txn_precision_typology": NaN,
+     "txn_precision_laundering": NaN
+    },
+    {
+     "k": 15,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 1,
+     "attempt_recall": 0.0196078431372549,
+     "attempt_recall_ci": [
+      0.003469603253442239,
+      0.10304807675589372
+     ],
+     "txn_recall": 0.03910614525139665,
+     "matches": 14,
+     "weighted_matches": 14.0,
+     "matches_per_day": 0.7777777777777778,
+     "match_precision_typology": 0.07142857142857142,
+     "match_precision_typology_ci": [
+      0.012721886112291648,
+      0.3146926955395781
+     ],
+     "match_precision_laundering": 0.07142857142857142,
+     "match_precision_laundering_ci": [
+      0.012721886112291648,
+      0.3146926955395781
+     ],
+     "txn_precision_typology": 0.006498027384543977,
+     "txn_precision_laundering": 0.007194244604316547
+    },
+    {
+     "k": 16,
+     "period": "train",
+     "attempts": 31,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      -1.2347636791715884e-17,
+      0.11025900073475385
+     ],
+     "txn_recall": 0.0,
+     "matches": 13,
+     "weighted_matches": 13.0,
+     "matches_per_day": 2.1666666666666665,
+     "match_precision_typology": 0.0,
+     "match_precision_typology_ci": [
+      0.0,
+      0.22810184305529166
+     ],
+     "match_precision_laundering": 0.0,
+     "match_precision_laundering_ci": [
+      0.0,
+      0.22810184305529166
+     ],
+     "txn_precision_typology": 0.0,
+     "txn_precision_laundering": 0.000704390702042733
+    },
+    {
+     "k": 16,
+     "period": "val",
+     "attempts": 4,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.48990002040399916
+     ],
+     "txn_recall": 0.0,
+     "matches": 0,
+     "weighted_matches": 0.0,
+     "matches_per_day": 0.0,
+     "match_precision_typology": NaN,
+     "match_precision_typology_ci": [
+      NaN,
+      NaN
+     ],
+     "match_precision_laundering": NaN,
+     "match_precision_laundering_ci": [
+      NaN,
+      NaN
+     ],
+     "txn_precision_typology": NaN,
+     "txn_precision_laundering": NaN
+    },
+    {
+     "k": 16,
+     "period": "test",
+     "attempts": 16,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.19361341827271994
+     ],
+     "txn_recall": 0.0,
+     "matches": 0,
+     "weighted_matches": 0.0,
+     "matches_per_day": 0.0,
+     "match_precision_typology": NaN,
+     "match_precision_typology_ci": [
+      NaN,
+      NaN
+     ],
+     "match_precision_laundering": NaN,
+     "match_precision_laundering_ci": [
+      NaN,
+      NaN
+     ],
+     "txn_precision_typology": NaN,
+     "txn_precision_laundering": NaN
+    },
+    {
+     "k": 16,
+     "period": "all",
+     "attempts": 51,
+     "attempts_detected": 0,
+     "attempt_recall": 0.0,
+     "attempt_recall_ci": [
+      0.0,
+      0.07004901388726806
+     ],
+     "txn_recall": 0.0,
+     "matches": 13,
+     "weighted_matches": 13.0,
+     "matches_per_day": 0.7222222222222222,
+     "match_precision_typology": 0.0,
+     "match_precision_typology_ci": [
+      0.0,
+      0.22810184305529166
+     ],
+     "match_precision_laundering": 0.0,
+     "match_precision_laundering_ci": [
+      0.0,
+      0.22810184305529166
+     ],
+     "txn_precision_typology": 0.0,
+     "txn_precision_laundering": 0.000704390702042733
+    }
+   ],
+   "chosen_k": 8,
+   "by_length": {},
+   "runtime": {
+    "scan_seconds": 29.0,
+    "workers": 4,
+    "min_degree_floor": 2,
+    "start_accounts": 227625,
+    "skipped_by_degree_cap": 0,
+    "rows": 52399,
+    "truncated_rows": 14
+   },
+   "anchored_latency": {
+    "p50_ms": 2.426794500138385,
+    "p95_ms": 4.844552350050434,
+    "max_ms": 10.746595000000525
+   }
+  }
+ },
+ "coverage": {
+  "bipartite": {
+   "txns": 263,
+   "flagged_by_any_query": 19,
+   "share": 0.07224334600760456
+  },
+  "cycle": {
+   "txns": 287,
+   "flagged_by_any_query": 109,
+   "share": 0.3797909407665505
+  },
+  "fan-in": {
+   "txns": 318,
+   "flagged_by_any_query": 251,
+   "share": 0.789308176100629
+  },
+  "fan-out": {
+   "txns": 342,
+   "flagged_by_any_query": 119,
+   "share": 0.347953216374269
+  },
+  "gather-scatter": {
+   "txns": 716,
+   "flagged_by_any_query": 551,
+   "share": 0.7695530726256983
+  },
+  "random": {
+   "txns": 191,
+   "flagged_by_any_query": 18,
+   "share": 0.09424083769633508
+  },
+  "scatter-gather": {
+   "txns": 626,
+   "flagged_by_any_query": 577,
+   "share": 0.9217252396166135
+  },
+  "stack": {
+   "txns": 466,
+   "flagged_by_any_query": 31,
+   "share": 0.06652360515021459
+  },
+  "(laundering, no typology label)": {
+   "txns": 1968,
+   "flagged_by_any_query": 196,
+   "share": 0.09959349593495935
+  }
+ }
+}

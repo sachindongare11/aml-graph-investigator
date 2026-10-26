@@ -1,0 +1,231 @@
+{
+ "rows": 5078345,
+ "ts_min": "2022-09-01 00:00:00",
+ "ts_max": "2022-09-18 16:18:00",
+ "days_span": 18,
+ "laundering_rows": 5177,
+ "laundering_rate": 0.0010194266045335635,
+ "txn_per_day": {
+  "min": 11,
+  "median": 207406.0,
+  "max": 1114921,
+  "n_days": 18
+ },
+ "daily": {
+  "2022-09-01": [
+   1114921,
+   322
+  ],
+  "2022-09-02": [
+   754449,
+   408
+  ],
+  "2022-09-03": [
+   207382,
+   391
+  ],
+  "2022-09-04": [
+   207430,
+   407
+  ],
+  "2022-09-05": [
+   482650,
+   471
+  ],
+  "2022-09-06": [
+   482089,
+   531
+  ],
+  "2022-09-07": [
+   482751,
+   497
+  ],
+  "2022-09-08": [
+   482773,
+   539
+  ],
+  "2022-09-09": [
+   654467,
+   514
+  ],
+  "2022-09-10": [
+   208325,
+   442
+  ],
+  "2022-09-11": [
+   396,
+   232
+  ],
+  "2022-09-12": [
+   281,
+   170
+  ],
+  "2022-09-13": [
+   184,
+   106
+  ],
+  "2022-09-14": [
+   121,
+   70
+  ],
+  "2022-09-15": [
+   46,
+   28
+  ],
+  "2022-09-16": [
+   46,
+   26
+  ],
+  "2022-09-17": [
+   23,
+   15
+  ],
+  "2022-09-18": [
+   11,
+   8
+  ]
+ },
+ "currency_recv": {
+  "US Dollar": 1879341,
+  "Euro": 1172017,
+  "Swiss Franc": 237884,
+  "Yuan": 206551,
+  "Shekel": 194988,
+  "Rupee": 192065,
+  "UK Pound": 181255,
+  "Ruble": 157361,
+  "Yen": 156319,
+  "Bitcoin": 148151,
+  "Canadian Dollar": 141357,
+  "Australian Dollar": 138511,
+  "Mexican Peso": 111030,
+  "Saudi Riyal": 89971,
+  "Brazil Real": 71544
+ },
+ "currency_paid": {
+  "US Dollar": 1895172,
+  "Euro": 1168297,
+  "Swiss Franc": 234860,
+  "Yuan": 213752,
+  "Shekel": 192184,
+  "Rupee": 190202,
+  "UK Pound": 180738,
+  "Yen": 155209,
+  "Ruble": 155178,
+  "Bitcoin": 146066,
+  "Canadian Dollar": 140042,
+  "Australian Dollar": 136769,
+  "Mexican Peso": 110159,
+  "Saudi Riyal": 89014,
+  "Brazil Real": 70703
+ },
+ "cross_currency_share": 0.014211322783308342,
+ "payment_format": {
+  "Cheque": 1864331,
+  "Credit Card": 1323324,
+  "ACH": 600797,
+  "Cash": 490891,
+  "Reinvestment": 481056,
+  "Wire": 171855,
+  "Bitcoin": 146091
+ },
+ "laundering_by_format": {
+  "ACH": {
+   "sum": 4483,
+   "mean": 0.00746
+  },
+  "Bitcoin": {
+   "sum": 56,
+   "mean": 0.00038
+  },
+  "Cash": {
+   "sum": 108,
+   "mean": 0.00022
+  },
+  "Cheque": {
+   "sum": 324,
+   "mean": 0.00017
+  },
+  "Credit Card": {
+   "sum": 206,
+   "mean": 0.00016
+  },
+  "Reinvestment": {
+   "sum": 0,
+   "mean": 0.0
+  },
+  "Wire": {
+   "sum": 0,
+   "mean": 0.0
+  }
+ },
+ "distinct_accounts": 515088,
+ "distinct_acct_numbers_ignoring_bank": 515080,
+ "self_transfers": 591212,
+ "exact_duplicate_rows": 9,
+ "positive_accounts": 6357,
+ "positive_account_rate": 0.01234158046780356,
+ "nulls": {
+  "ts": 0,
+  "from_bank": 0,
+  "from_acct": 0,
+  "to_bank": 0,
+  "to_acct": 0,
+  "amt_recv": 0,
+  "cur_recv": 0,
+  "amt_paid": 0,
+  "cur_paid": 0,
+  "fmt": 0,
+  "label": 0,
+  "from_id": 0,
+  "to_id": 0
+ },
+ "pattern_attempts": 370,
+ "pattern_rows": 3209,
+ "pattern_label_values": {
+  "1": 3209
+ },
+ "attempts_by_typology": {
+  "bipartite": 49,
+  "cycle": 54,
+  "fan-in": 40,
+  "fan-out": 48,
+  "gather-scatter": 51,
+  "random": 41,
+  "scatter-gather": 44,
+  "stack": 43
+ },
+ "pattern_txns_by_typology": {
+  "gather-scatter": 716,
+  "scatter-gather": 626,
+  "stack": 466,
+  "fan-out": 342,
+  "fan-in": 318,
+  "cycle": 287,
+  "bipartite": 263,
+  "random": 191
+ },
+ "pattern_rows_per_attempt": {
+  "count": 370.0,
+  "mean": 8.7,
+  "std": 7.7,
+  "min": 1.0,
+  "25%": 2.0,
+  "50%": 6.5,
+  "75%": 13.0,
+  "max": 32.0
+ },
+ "pattern_rows_unmatched": 0,
+ "pattern_rows_matching_multiple_txns": 0,
+ "pattern_rows_matched_to_nonlaundering_txn": 0,
+ "pattern_txn_in_multiple_attempts": 0,
+ "laundering_txns_not_in_patterns": 1968,
+ "accounts_file_cols": [
+  "Bank Name",
+  "Bank ID",
+  "Account Number",
+  "Entity ID",
+  "Entity Name"
+ ],
+ "accounts_file_rows": 518581
+}
