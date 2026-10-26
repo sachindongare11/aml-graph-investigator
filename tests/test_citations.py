@@ -256,3 +256,21 @@ def test_db_fetch_reads_transactions_from_neo4j(toy_db):
     finally:
         drv.close()
     assert list(out) == [toy_db.ids["fi1"]] and out[toy_db.ids["fi1"]].dst == "1-FIH" and out[toy_db.ids["fi1"]].amount == 100.0
+
+
+def test_normalise_thin_space_thousands_and_nonbreaking_hyphen():
+    from aml.agent.citations import normalise
+    assert normalise("15 881.58 Rupee") == "15,881.58 Rupee"
+    assert normalise("2022‑09‑01") == "2022-09-01"
+    assert normalise("ACH 3 000") == "ACH 3 000"          # an ordinary space is left alone
+
+
+def test_score_talk_and_recommendation_without_figures_are_not_facts():
+    from aml.agent.citations import is_factual
+    assert not is_factual("The model score is driven by a self-transfer flag and community size.", False)
+    assert not is_factual("Because the transaction flow is simple, further information is needed.", False)
+    assert is_factual("The account sent funds to another account.", False)           # a real movement claim still needs a citation
+    assert is_factual("The model score is high and the account sent 5 EUR.", True)
+def test_score_talk_does_not_hide_movement():
+    from aml.agent.citations import is_factual
+    assert is_factual("The account that scored high sent funds abroad.", False)

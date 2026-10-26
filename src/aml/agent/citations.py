@@ -329,14 +329,30 @@ def check_attributes(sentence: str, txns: list[Txn]) -> list[Claim]:
     return claims
 
 
+SCORE_TALK = re.compile(r"\b(model score|classifier|score of|scored|threshold|driven by|score drivers?)\b", re.I)
+RECOMMENDING = re.compile(r"^(because|therefore|hence|given|as a result|overall|in summary)\b|\b(further (?:information|investigation|review)|"
+                          r"recommend\w*|warrants?|should be)\b", re.I)
+MONEY_MOVED = re.compile(r"\b(sent|received|paid|wired|moved|forwarded|deposited|withdr[ae]w|credited|debited)\b", re.I)
+SPACES_IN_NUMBER = re.compile(r"(?<=\d)[\u00a0\u2009\u202f](?=\d{3}(?!\d))")
+DASHES_IN_DATE = re.compile(r"(?<=\d)[\u2010\u2011\u2012\u2013](?=\d)")
+
+
+def normalise(text: str) -> str:
+    """Typographic variants a model may emit: 15 881.58 (no-break or thin space) and non-breaking hyphens in dates."""
+    return DASHES_IN_DATE.sub("-", SPACES_IN_NUMBER.sub(",", text))
+
+
 def is_factual(sentence: str, claims_present: bool) -> bool:
+    """Score explanations and recommendations that state no figure, id or date are interpretation, not checkable fact."""
+    if not claims_present and not MONEY_MOVED.search(sentence) and (SCORE_TALK.search(sentence) or RECOMMENDING.search(sentence.strip())):
+        return False
     if ABSENCE.search(sentence) and not claims_present:
         return False
     return claims_present or bool(MOVEMENT.search(sentence))
 
 
 def check_summary(summary: str, fetch: Fetch, as_of: int, semantic: SemanticChecker | None = None) -> CitationReport:
-    sentences = [SentenceResult(text=s, cited=cited_ids(s)) for s in split_sentences(summary)]
+    sentences = [SentenceResult(text=s, cited=cited_ids(s)) for s in split_sentences(normalise(summary))]
     unique = list(dict.fromkeys(t for s in sentences for t in s.cited))
     found = fetch(unique)
     existing = [t for t in unique if t in found]
